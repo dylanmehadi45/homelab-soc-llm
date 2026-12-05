@@ -36,6 +36,12 @@ La table ARP d'OPNsense (`arp -an`) liste les adresses locales de chaque interfa
 
 Redémarrage d'OPNsense pour appliquer la configuration enregistrée, puis vérification de l'adresse de vtnet0 avec `ifconfig vtnet0`.
 
+```
+inet 192.168.5.20 netmask 0xffffff00 broadcast 192.168.5.255
+```
+
+Résultat : l'adresse fixe est appliquée.
+
 ## Historique de l'analyse
 
 Les échanges fonctionnent quand OPNsense initie la communication (il envoie sa propre requête ARP et reçoit la réponse), mais pas quand une autre machine l'interroge en premier.
