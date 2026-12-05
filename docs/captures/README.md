@@ -109,3 +109,4 @@
 | Fichier | Contenu |
 |---|---|
 | 01-opnsense-tailscale-authentification.png | Page d'authentification du plugin Tailscale (clé non visible) |
+| 02-opnsense-routes-annoncees.png | Routes annoncées par OPNsense : zone SOC 10.10.10.0/24 et Proxmox 192.168.5.10/32 |
