@@ -86,3 +86,4 @@
 | 33-interface-web-delai-depasse.png | Premier essai d'accès à https://192.168.5.20 : délai dépassé |
 | 34-configuration-wan-ip-fixe.png | Configuration du WAN en IP fixe 192.168.5.20 |
 | 35-interfaces-finales-pf-desactive.png | Adressage final : WAN 192.168.5.20, LAN 10.10.10.1, OPT1 10.10.20.1, OPT2 10.10.30.1, pare-feu désactivé temporairement |
+| 36-diagnostic-wan-internet-ok.png | Diagnostic : pare-feu désactivé, passerelle VMware et Internet (1.1.1.1) joignables depuis OPNsense |
