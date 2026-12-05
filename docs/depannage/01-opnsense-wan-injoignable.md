@@ -40,7 +40,7 @@ Redémarrage d'OPNsense pour appliquer la configuration enregistrée, puis véri
 inet 192.168.5.20 netmask 0xffffff00 broadcast 192.168.5.255
 ```
 
-Résultat : l'adresse fixe est appliquée.
+Résultat : l'adresse fixe est appliquée, et la page de connexion de l'interface web s'affiche sur https://192.168.5.20.
 
 ## Historique de l'analyse
 
