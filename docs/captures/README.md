@@ -100,3 +100,4 @@
 | 47-regle-wan-destination.png | Règle WAN : destination This Firewall, port HTTPS (443) |
 | 48-regle-wan-formulaire-haut.png | Règle WAN : interface WAN, Pass, In, IPv4, TCP |
 | 49-regle-wan-formulaire-bas.png | Règle WAN : source 192.168.5.1/32, destination This Firewall, port 443 |
+| 50-mise-a-jour-requise-plugin.png | Installation d'un plugin refusée : mise à jour vers 26.7.10p2 requise |
