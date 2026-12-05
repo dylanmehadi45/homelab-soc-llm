@@ -81,3 +81,4 @@
 | 28-configuration-ip-choix-interface.png | Option 2 du menu : choix de l'interface à configurer (WAN en DHCP par défaut) |
 | 29-configuration-wan-dhcp.png | Configuration du WAN : refus du DHCP pour une IP fixe |
 | 30-configuration-opt2-passerelle-erreur.png | Erreur : passerelle saisie sur OPT2 (interface interne), configuration annulée et refaite |
+| 31-menu-interfaces-configurees.png | Zones internes configurées (10.10.10.1, 10.10.20.1, 10.10.30.1), WAN encore en DHCP (192.168.5.129) |
