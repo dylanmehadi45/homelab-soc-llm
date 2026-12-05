@@ -118,3 +118,5 @@
 | 08-opnsense-tailscale-statut-running.png | Statut du plugin : Running, adresse Tailscale d'OPNsense 100.122.71.6 |
 | 09-proxmox-route-retour-tailscale.png | Proxmox : ajout de la route de retour 100.64.0.0/10 via OPNsense (192.168.5.20) |
 | 10-proxmox-route-permanente.png | Route de retour rendue permanente dans /etc/network/interfaces et présente dans la table de routage |
+| 11-regle-binome-proxmox-haut.png | Règle Binôme vers Proxmox : interface TAILSCALE, Pass, In, IPv4, TCP |
+| 12-regle-binome-proxmox-bas.png | Règle Binôme vers Proxmox : source 100.64.0.0/10, destination 192.168.5.10/32 port 8006, journalisée |
