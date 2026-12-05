@@ -115,3 +115,4 @@
 | 05-opnsense-ajout-interface-tailscale0.png | Ajout de l'interface tailscale0, sans adresse IPv4 et sans blocage des réseaux privés |
 | 06-opnsense-interface-opt3-ajoutee.png | Interface opt3 (tailscale0) ajoutée, état encore inactif |
 | 07-opnsense-interfaces-renommees.png | Interfaces renommées VICTIMES, ATTAQUANT et TAILSCALE |
+| 08-opnsense-tailscale-statut-running.png | Statut du plugin : Running, adresse Tailscale d'OPNsense 100.122.71.6 |
