@@ -80,6 +80,7 @@ docs/
 | 5 décembre 2026 | Proxmox : route de retour permanente 100.64.0.0/10 via 192.168.5.20 | Terminé |
 | 5 décembre 2026 | Compte Proxmox du binôme (realm pve) avec droits limités à son pool, au stockage et au bridge vmbr1 | Terminé |
 | 5 décembre 2026 | Règles TAILSCALE journalisées : binôme vers Proxmox (TCP 8006) et vers la zone SOC | Terminé |
+| 5 décembre 2026 | Binôme invité dans le réseau Tailscale, accès à Proxmox validé à distance | Terminé |
 
 ## Règles de pare-feu
 
