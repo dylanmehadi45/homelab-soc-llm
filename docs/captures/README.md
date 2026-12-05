@@ -67,3 +67,4 @@
 | 14-vm-onglet-network-virtio.png | Carte réseau corrigée : modèle VirtIO sur vmbr0 |
 | 15-vm-hardware-cartes-e1000.png | Onglet Hardware : quatre cartes réseau sur vmbr0 à vmbr3, net1 à net3 encore en e1000 |
 | 16-edition-carte-net1.png | Édition de net1 : firewall décoché, modèle à passer de Intel E1000 à VirtIO |
+| 17-vm-hardware-final.png | Matériel final : quatre cartes VirtIO sans pare-feu Proxmox, de vmbr0 à vmbr3 |

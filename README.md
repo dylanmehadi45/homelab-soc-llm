@@ -26,6 +26,17 @@ Période : du 3 au 31 décembre 2026.
 | vmbr2 | Victimes | 10.10.20.0/24 | Ubuntu Server, Windows |
 | vmbr3 | Attaquant | 10.10.30.0/24 | Kali Linux |
 
+## VM OPNsense (VM 100)
+
+OPNsense 26.7, 2 vCPU, 2 Go de RAM, disque de 16 Go.
+
+| Carte | Bridge | Adresse MAC | Rôle prévu |
+|---|---|---|---|
+| net0 | vmbr0 | BC:24:11:0D:DC:C1 | WAN |
+| net1 | vmbr1 | BC:24:11:9F:FD:F8 | SOC |
+| net2 | vmbr2 | BC:24:11:41:C4:61 | Victimes |
+| net3 | vmbr3 | BC:24:11:53:7F:B9 | Attaquant |
+
 ## Organisation du dépôt
 
 ```
@@ -47,3 +58,4 @@ docs/
 | 5 décembre 2026 | Configuration des dépôts (Debian, pve-no-subscription) et mise à jour, noyau 7.0.14-32 | Terminé |
 | 5 décembre 2026 | Redémarrage, noyau 7.0.14-32-pve actif (vérifié avec uname -r) | Terminé |
 | 5 décembre 2026 | Création des bridges vmbr1 (SOC), vmbr2 (Victimes), vmbr3 (Attaquant), sans IP ni port physique | Terminé |
+| 5 décembre 2026 | Création de la VM OPNsense (VM 100) avec quatre cartes VirtIO | Terminé |
