@@ -93,3 +93,4 @@
 | 40-wan-ip-fixe-appliquee.png | Après redémarrage : vtnet0 porte bien 192.168.5.20/24 |
 | 41-pf-desactive-apres-redemarrage.png | Pare-feu de nouveau désactivé temporairement après le redémarrage |
 | 42-interface-web-page-connexion.png | Interface web d'OPNsense accessible sur https://192.168.5.20 |
+| 43-assistant-etape-wan.png | Assistant de configuration, étape WAN : passerelle à renseigner, blocage RFC1918 à décocher |
