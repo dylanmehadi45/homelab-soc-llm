@@ -44,3 +44,4 @@
 | Fichier | Contenu |
 |---|---|
 | 01-bridges-avant-creation.png | Seul vmbr0 existe avant la création des bridges du lab |
+| 02-bridges-crees-non-appliques.png | vmbr1, vmbr2 et vmbr3 créés avec leurs commentaires, configuration pas encore appliquée |
