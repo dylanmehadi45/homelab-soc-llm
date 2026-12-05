@@ -24,7 +24,19 @@ Date : 5 décembre 2026
 22:17:48.776288 00:0c:29:0f:86:30 > ff:ff:ff:ff:ff:ff, ethertype ARP (0x0806), length 42: Request who-has 192.168.5.20 tell 192.168.5.10, length 28
 ```
 
-## Analyse en cours
+## Cause
+
+La table ARP d'OPNsense (`arp -an`) liste les adresses locales de chaque interface. Sur vtnet0, l'adresse locale est 192.168.5.129, l'ancienne adresse obtenue par DHCP, et non 192.168.5.20. La configuration enregistrée (affichée dans le menu de la console) indique bien 192.168.5.20, mais elle n'a pas été appliquée à l'interface : le client DHCP a conservé l'ancienne adresse. OPNsense ne répond donc pas aux requêtes ARP pour 192.168.5.20, et ses propres pings sortaient avec l'adresse .129.
+
+```
+? (192.168.5.129) at bc:24:11:0d:dc:c1 on vtnet0 permanent [ethernet]
+```
+
+## Correction
+
+Redémarrage d'OPNsense pour appliquer la configuration enregistrée, puis vérification de l'adresse de vtnet0 avec `ifconfig vtnet0`.
+
+## Historique de l'analyse
 
 Les échanges fonctionnent quand OPNsense initie la communication (il envoie sa propre requête ARP et reçoit la réponse), mais pas quand une autre machine l'interroge en premier.
 

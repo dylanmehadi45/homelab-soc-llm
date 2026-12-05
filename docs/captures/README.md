@@ -89,3 +89,4 @@
 | 36-diagnostic-wan-internet-ok.png | Diagnostic : pare-feu désactivé, passerelle VMware et Internet (1.1.1.1) joignables depuis OPNsense |
 | 37-diagnostic-proxmox-vers-wan-injoignable.png | Diagnostic : Proxmox ne joint pas 192.168.5.20 sur vmbr0 (Destination Host Unreachable, pas de réponse ARP) |
 | 38-diagnostic-opnsense-vers-proxmox-ok.png | Diagnostic : OPNsense joint Proxmox (192.168.5.10) quand c'est lui qui initie l'échange |
+| 39-diagnostic-arp-wan-encore-en-129.png | Cause trouvée : vtnet0 porte encore l'adresse DHCP 192.168.5.129, l'IP fixe .20 n'est pas appliquée |
