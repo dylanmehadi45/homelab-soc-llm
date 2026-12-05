@@ -102,3 +102,4 @@
 | 49-regle-wan-formulaire-bas.png | Règle WAN : source 192.168.5.1/32, destination This Firewall, port 443 |
 | 50-mise-a-jour-requise-plugin.png | Installation d'un plugin refusée : mise à jour vers 26.7.10p2 requise |
 | 51-notes-version-26-7-10.png | Notes de version d'OPNsense 26.7.10 avant la mise à jour |
+| 52-mise-a-jour-en-cours.png | Mise à jour d'OPNsense en cours (105 paquets) |
