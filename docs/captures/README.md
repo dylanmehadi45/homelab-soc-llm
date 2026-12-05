@@ -38,3 +38,9 @@
 | 18-proxmox-depot-no-subscription-ajoute.png | Dépôt pve-no-subscription ajouté : configuration finale des dépôts |
 | 19-proxmox-mise-a-jour-terminee.png | Mise à jour terminée, nouveau noyau 7.0.14-32 installé |
 | 20-proxmox-mise-a-jour-console.png | Console de mise à jour : redémarrage demandé pour activer le noyau |
+
+## 02-reseau : bridges et segmentation (5 décembre 2026)
+
+| Fichier | Contenu |
+|---|---|
+| 01-bridges-avant-creation.png | Seul vmbr0 existe avant la création des bridges du lab |

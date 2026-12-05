@@ -24,6 +24,7 @@ docs/
   captures/
     00-planning/   Tableaux de suivi monday.com
     01-proxmox/    Installation de VMware et de Proxmox VE
+    02-reseau/     Bridges et segmentation réseau
 ```
 
 ## Journal
