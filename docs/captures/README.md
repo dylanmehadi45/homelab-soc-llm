@@ -84,3 +84,4 @@
 | 31-menu-interfaces-configurees.png | Zones internes configurées (10.10.10.1, 10.10.20.1, 10.10.30.1), WAN encore en DHCP (192.168.5.129) |
 | 32-shell-pfctl-desactive.png | Désactivation temporaire du pare-feu (pfctl -d) pour accéder à l'interface web |
 | 33-interface-web-delai-depasse.png | Premier essai d'accès à https://192.168.5.20 : délai dépassé |
+| 34-configuration-wan-ip-fixe.png | Configuration du WAN en IP fixe 192.168.5.20 |
