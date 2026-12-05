@@ -69,3 +69,4 @@
 | 16-edition-carte-net1.png | Édition de net1 : firewall décoché, modèle à passer de Intel E1000 à VirtIO |
 | 17-vm-hardware-final.png | Matériel final : quatre cartes VirtIO sans pare-feu Proxmox, de vmbr0 à vmbr3 |
 | 18-installateur-choix-clavier.png | Installateur OPNsense (bsdinstall) : choix du clavier |
+| 19-installateur-menu-installation.png | Menu de l'installateur OPNsense 26.7 : choix entre ZFS et UFS |
