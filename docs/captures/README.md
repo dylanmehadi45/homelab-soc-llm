@@ -87,3 +87,4 @@
 | 34-configuration-wan-ip-fixe.png | Configuration du WAN en IP fixe 192.168.5.20 |
 | 35-interfaces-finales-pf-desactive.png | Adressage final : WAN 192.168.5.20, LAN 10.10.10.1, OPT1 10.10.20.1, OPT2 10.10.30.1, pare-feu désactivé temporairement |
 | 36-diagnostic-wan-internet-ok.png | Diagnostic : pare-feu désactivé, passerelle VMware et Internet (1.1.1.1) joignables depuis OPNsense |
+| 37-diagnostic-proxmox-vers-wan-injoignable.png | Diagnostic : Proxmox ne joint pas 192.168.5.20 sur vmbr0 (Destination Host Unreachable, pas de réponse ARP) |
