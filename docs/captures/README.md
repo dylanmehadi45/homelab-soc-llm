@@ -121,3 +121,5 @@
 | 11-regle-binome-proxmox-haut.png | Règle Binôme vers Proxmox : interface TAILSCALE, Pass, In, IPv4, TCP |
 | 12-regle-binome-proxmox-bas.png | Règle Binôme vers Proxmox : source 100.64.0.0/10, destination 192.168.5.10/32 port 8006, journalisée |
 | 13-erreur-interface-origin.png | Erreur de validation : le champ Interface (origin) ne doit pas être rempli sur une règle entrante |
+| 14-regle-binome-soc-haut.png | Règle Binôme vers zone SOC : interface TAILSCALE, origine any, Pass, In, IPv4, tout protocole |
+| 15-regle-binome-soc-bas.png | Règle Binôme vers zone SOC : source 100.64.0.0/10, destination SOC network |
