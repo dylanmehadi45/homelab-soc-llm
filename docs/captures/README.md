@@ -70,3 +70,4 @@
 | 17-vm-hardware-final.png | Matériel final : quatre cartes VirtIO sans pare-feu Proxmox, de vmbr0 à vmbr3 |
 | 18-installateur-choix-clavier.png | Installateur OPNsense (bsdinstall) : choix du clavier |
 | 19-installateur-menu-installation.png | Menu de l'installateur OPNsense 26.7 : choix entre ZFS et UFS |
+| 20-installateur-choix-disque.png | Choix du disque d'installation : da0 (16 Go), pas le lecteur DVD cd0 |
