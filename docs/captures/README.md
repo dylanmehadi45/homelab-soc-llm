@@ -46,3 +46,9 @@
 | 01-bridges-avant-creation.png | Seul vmbr0 existe avant la création des bridges du lab |
 | 02-bridges-crees-non-appliques.png | vmbr1, vmbr2 et vmbr3 créés avec leurs commentaires, configuration pas encore appliquée |
 | 03-bridges-actifs.png | Configuration appliquée : vmbr0 à vmbr3 présents, les bridges du lab sans VM sont en état UNKNOWN |
+
+## 03-opnsense : pare-feu entre les zones (5 décembre 2026)
+
+| Fichier | Contenu |
+|---|---|
+| 01-iso-opnsense-26-7.png | ISO d'OPNsense 26.7 (image dvd, amd64) téléchargée et décompressée |
