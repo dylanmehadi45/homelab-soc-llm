@@ -113,3 +113,4 @@
 | 03-opnsense-tailscale-parametres.png | Paramètres du plugin : activé, port 41641, pas de nœud de sortie, pas d'acceptation de routes |
 | 04-opnsense-attribution-interfaces.png | Page des attributions d'interfaces avant l'ajout de tailscale0 |
 | 05-opnsense-ajout-interface-tailscale0.png | Ajout de l'interface tailscale0, sans adresse IPv4 et sans blocage des réseaux privés |
+| 06-opnsense-interface-opt3-ajoutee.png | Interface opt3 (tailscale0) ajoutée, état encore inactif |
