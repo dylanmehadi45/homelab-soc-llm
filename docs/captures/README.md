@@ -95,3 +95,4 @@
 | 42-interface-web-page-connexion.png | Interface web d'OPNsense accessible sur https://192.168.5.20 |
 | 43-assistant-etape-wan.png | Assistant de configuration, étape WAN : passerelle à renseigner, blocage RFC1918 à décocher |
 | 44-assistant-etape-lan.png | Assistant, étape LAN : 10.10.10.1/24 avec serveur DHCP |
+| 45-assistant-options.png | Assistant, options : un seul WAN, enregistrement DHCP/DNS automatique, pas d'IPsec |
