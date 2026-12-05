@@ -94,3 +94,4 @@
 | 41-pf-desactive-apres-redemarrage.png | Pare-feu de nouveau désactivé temporairement après le redémarrage |
 | 42-interface-web-page-connexion.png | Interface web d'OPNsense accessible sur https://192.168.5.20 |
 | 43-assistant-etape-wan.png | Assistant de configuration, étape WAN : passerelle à renseigner, blocage RFC1918 à décocher |
+| 44-assistant-etape-lan.png | Assistant, étape LAN : 10.10.10.1/24 avec serveur DHCP |
