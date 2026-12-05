@@ -127,3 +127,4 @@
 | 17-proxmox-droits-binome.png | Droits Proxmox du compte du binôme : pool-llm, stockage, et uniquement le bridge vmbr1 |
 | 18-opnsense-tailscale-pair-binome.png | Le PC Windows du binôme apparaît comme pair Tailscale (100.94.194.4) |
 | 19-console-tailscale-machines.png | Console Tailscale : opnsense et le PC du binôme (comptes masqués), routes annoncées en attente d'approbation |
+| 20-console-tailscale-routes-approuvees.png | Routes 10.10.10.0/24 et 192.168.5.10/32 approuvées dans la console Tailscale |
