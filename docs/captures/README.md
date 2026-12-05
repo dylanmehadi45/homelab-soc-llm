@@ -85,3 +85,4 @@
 | 32-shell-pfctl-desactive.png | Désactivation temporaire du pare-feu (pfctl -d) pour accéder à l'interface web |
 | 33-interface-web-delai-depasse.png | Premier essai d'accès à https://192.168.5.20 : délai dépassé |
 | 34-configuration-wan-ip-fixe.png | Configuration du WAN en IP fixe 192.168.5.20 |
+| 35-interfaces-finales-pf-desactive.png | Adressage final : WAN 192.168.5.20, LAN 10.10.10.1, OPT1 10.10.20.1, OPT2 10.10.30.1, pare-feu désactivé temporairement |

@@ -37,6 +37,13 @@ OPNsense 26.7, 2 vCPU, 2 Go de RAM, disque de 16 Go.
 | net2 | vmbr2 | BC:24:11:41:C4:61 | Victimes |
 | net3 | vmbr3 | BC:24:11:53:7F:B9 | Attaquant |
 
+| Interface OPNsense | Carte | Adresse | DHCP |
+|---|---|---|---|
+| WAN | vtnet0 | 192.168.5.20/24, passerelle 192.168.5.2 | Non |
+| LAN (SOC) | vtnet1 | 10.10.10.1/24 | 10.10.10.100 à 10.10.10.200 |
+| OPT1 (Victimes) | vtnet2 | 10.10.20.1/24 | 10.10.20.100 à 10.10.20.200 |
+| OPT2 (Attaquant) | vtnet3 | 10.10.30.1/24 | 10.10.30.100 à 10.10.30.200 |
+
 ## Organisation du dépôt
 
 ```
@@ -59,3 +66,4 @@ docs/
 | 5 décembre 2026 | Redémarrage, noyau 7.0.14-32-pve actif (vérifié avec uname -r) | Terminé |
 | 5 décembre 2026 | Création des bridges vmbr1 (SOC), vmbr2 (Victimes), vmbr3 (Attaquant), sans IP ni port physique | Terminé |
 | 5 décembre 2026 | Création de la VM OPNsense (VM 100) avec quatre cartes VirtIO | Terminé |
+| 5 décembre 2026 | Installation d'OPNsense 26.7 (UFS), attribution des interfaces et adressage | Terminé |
