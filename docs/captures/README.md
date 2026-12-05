@@ -36,3 +36,4 @@
 | 16-proxmox-depots-tous-desactives.png | Dépôts APT : erreur, les dépôts Debian ont aussi été désactivés |
 | 17-proxmox-depots-debian-reactives.png | Dépôts Debian réactivés, dépôts enterprise désactivés |
 | 18-proxmox-depot-no-subscription-ajoute.png | Dépôt pve-no-subscription ajouté : configuration finale des dépôts |
+| 19-proxmox-mise-a-jour-terminee.png | Mise à jour terminée, nouveau noyau 7.0.14-32 installé |
