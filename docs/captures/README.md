@@ -1,0 +1,34 @@
+# Captures d'écran
+
+## 00-planning : tableaux de suivi (3 décembre 2026)
+
+| Fichier | Contenu |
+|---|---|
+| 01-monday-choix-des-vues.png | Choix des vues monday.com (Kanban, Gantt) |
+| 02-monday-liste-projets.png | Création du projet |
+| 03-monday-liste-projets-2.png | Création du projet |
+| 04-monday-tableau-initial.png | Premier tableau avec les trois blocs du projet |
+| 05-monday-creation-tableau-ia.png | Création d'un tableau par l'assistant IA |
+| 06-monday-tableau-soc.png | Tableau de suivi de la partie SOC |
+| 07-monday-tableau-llm-mise-en-place.png | Tableau LLM : mise en place et prototype |
+| 08-monday-tableau-llm-prototype.png | Tableau LLM : prototype complété |
+| 09-monday-tableau-llm-integration.png | Tableau LLM : groupe intégration ajouté |
+
+## 01-proxmox : installation de l'hyperviseur (5 décembre 2026)
+
+| Fichier | Contenu |
+|---|---|
+| 01-machine-hote-ressources.png | Ressources de la machine hôte, virtualisation activée |
+| 02-broadcom-telechargements.png | Portail Broadcom, recherche de Workstation Pro |
+| 03-vmware-choix-version.png | Choix de VMware Workstation Pro 26H1 pour Windows |
+| 04-vmware-systeme-invite.png | Choix du système invité |
+| 05-vmware-disque-virtuel.png | Configuration du disque virtuel |
+| 06-vmware-recapitulatif-initial.png | Récapitulatif avant personnalisation du matériel |
+| 07-vmware-processeurs.png | Réglage des processeurs et de la virtualisation imbriquée |
+| 08-vmware-recapitulatif-final.png | Récapitulatif final : 8 cœurs, 20 Go, 250 Go, NAT |
+| 09-vmware-carte-reseau-nat.png | Carte réseau en NAT |
+| 10-proxmox-installation-reseau.png | Configuration réseau de l'installateur Proxmox |
+| 11-proxmox-installation-resume.png | Résumé de l'installation de Proxmox VE |
+| 12-proxmox-console-premier-demarrage.png | Console après le premier démarrage |
+| 13-proxmox-interface-web-connexion.png | Page de connexion de l'interface web |
+| 14-proxmox-interface-web-datacenter.png | Interface web : vue Datacenter, Proxmox VE 9.3.1 |
