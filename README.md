@@ -15,7 +15,7 @@ Période : du 3 au 31 décembre 2026.
 | Hyperviseur hôte | VMware Workstation Pro 26H1 (Windows 11) |
 | Proxmox VE | 9.3.1 (ISO 9.3-1), dans une VM VMware avec virtualisation imbriquée |
 | VM Proxmox | 8 vCPU, 20 Go de RAM, disque de 250 Go, réseau NAT |
-| Adresse de Proxmox | 192.168.5.10/24, passerelle et DNS 192.168.5.2 (NAT VMware VMnet8) |
+| Adresse de Proxmox | 192.168.5.10/24, passerelle et DNS 192.168.5.2 (NAT VMware VMnet8), route 100.64.0.0/10 via 192.168.5.20 pour les réponses aux clients Tailscale |
 
 ## Plan réseau
 
@@ -76,3 +76,5 @@ docs/
 | 5 décembre 2026 | Dépannage du WAN (adresse DHCP conservée, voir docs/depannage), assistant de configuration | Terminé |
 | 5 décembre 2026 | Règle WAN : accès HTTPS à l'administration d'OPNsense depuis le PC hôte uniquement (192.168.5.1), journalisée | Terminé |
 | 5 décembre 2026 | Mise à jour d'OPNsense en 26.7.10p2, installation du plugin os-tailscale 1.4 (Tailscale 1.104.7) | Terminé |
+| 5 décembre 2026 | Tailscale sur OPNsense (100.122.71.6) : routes annoncées 10.10.10.0/24 et 192.168.5.10/32, interface TAILSCALE assignée | Terminé |
+| 5 décembre 2026 | Proxmox : route de retour permanente 100.64.0.0/10 via 192.168.5.20 | Terminé |
