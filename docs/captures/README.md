@@ -97,3 +97,4 @@
 | 44-assistant-etape-lan.png | Assistant, étape LAN : 10.10.10.1/24 avec serveur DHCP |
 | 45-assistant-options.png | Assistant, options : un seul WAN, enregistrement DHCP/DNS automatique, pas d'IPsec |
 | 46-regle-wan-organisation.png | Création de la règle WAN : section Organisation |
+| 47-regle-wan-destination.png | Règle WAN : destination This Firewall, port HTTPS (443) |
