@@ -125,3 +125,4 @@
 | 15-regle-binome-soc-bas.png | Règle Binôme vers zone SOC : source 100.64.0.0/10, destination SOC network |
 | 16-liste-regles-pare-feu.png | Liste des règles : règles par défaut de SOC, accès admin WAN, deux règles TAILSCALE journalisées |
 | 17-proxmox-droits-binome.png | Droits Proxmox du compte du binôme : pool-llm, stockage, et uniquement le bridge vmbr1 |
+| 18-opnsense-tailscale-pair-binome.png | Le PC Windows du binôme apparaît comme pair Tailscale (100.94.194.4) |
