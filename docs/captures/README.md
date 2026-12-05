@@ -34,3 +34,4 @@
 | 14-proxmox-interface-web-datacenter.png | Interface web : vue Datacenter, Proxmox VE 9.3.1 |
 | 15-proxmox-verification-virtualisation-imbriquee.png | Vérification de la virtualisation imbriquée : 8 cœurs avec l'extension svm |
 | 16-proxmox-depots-tous-desactives.png | Dépôts APT : erreur, les dépôts Debian ont aussi été désactivés |
+| 17-proxmox-depots-debian-reactives.png | Dépôts Debian réactivés, dépôts enterprise désactivés |
