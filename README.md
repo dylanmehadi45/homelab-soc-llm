@@ -34,3 +34,4 @@ docs/
 | 5 décembre 2026 | Installation de VMware Workstation Pro et de Proxmox VE 9.3 | Terminé |
 | 5 décembre 2026 | Vérification de la virtualisation imbriquée (8 cœurs avec svm) | Terminé |
 | 5 décembre 2026 | Configuration des dépôts (Debian, pve-no-subscription) et mise à jour, noyau 7.0.14-32 | Terminé |
+| 5 décembre 2026 | Redémarrage, noyau 7.0.14-32-pve actif (vérifié avec uname -r) | Terminé |
