@@ -55,3 +55,4 @@
 | 02-upload-iso-proxmox.png | Envoi de l'ISO d'OPNsense dans le stockage local de Proxmox |
 | 03-upload-iso-termine.png | ISO copiée dans /var/lib/vz/template/iso/ (TASK OK) |
 | 04-creation-vm-disque-erreur.png | Création de la VM : 16 saisi dans le numéro de périphérique (scsi16) au lieu de la taille |
+| 05-creation-vm-recapitulatif.png | Récapitulatif de la VM OPNsense : 2 cœurs, 2 Go, disque de 16 Go, carte réseau encore en e1000 |
