@@ -44,6 +44,8 @@ OPNsense 26.7, 2 vCPU, 2 Go de RAM, disque de 16 Go.
 | OPT1 (Victimes) | vtnet2 | 10.10.20.1/24 | 10.10.20.100 à 10.10.20.200 |
 | OPT2 (Attaquant) | vtnet3 | 10.10.30.1/24 | 10.10.30.100 à 10.10.30.200 |
 
+Administration : https://192.168.5.20, autorisée uniquement depuis 192.168.5.1 (PC hôte) par une règle WAN journalisée. Le blocage des réseaux RFC1918 est désactivé sur le WAN, car celui-ci est relié au réseau NAT de VMware et non directement à Internet.
+
 ## Organisation du dépôt
 
 ```
@@ -67,3 +69,5 @@ docs/
 | 5 décembre 2026 | Création des bridges vmbr1 (SOC), vmbr2 (Victimes), vmbr3 (Attaquant), sans IP ni port physique | Terminé |
 | 5 décembre 2026 | Création de la VM OPNsense (VM 100) avec quatre cartes VirtIO | Terminé |
 | 5 décembre 2026 | Installation d'OPNsense 26.7 (UFS), attribution des interfaces et adressage | Terminé |
+| 5 décembre 2026 | Dépannage du WAN (adresse DHCP conservée, voir docs/depannage), assistant de configuration | Terminé |
+| 5 décembre 2026 | Règle WAN : accès HTTPS à l'administration d'OPNsense depuis le PC hôte uniquement (192.168.5.1), journalisée | Terminé |
