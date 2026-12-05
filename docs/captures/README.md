@@ -54,3 +54,4 @@
 | 01-iso-opnsense-26-7.png | ISO d'OPNsense 26.7 (image dvd, amd64) téléchargée et décompressée |
 | 02-upload-iso-proxmox.png | Envoi de l'ISO d'OPNsense dans le stockage local de Proxmox |
 | 03-upload-iso-termine.png | ISO copiée dans /var/lib/vz/template/iso/ (TASK OK) |
+| 04-creation-vm-disque-erreur.png | Création de la VM : 16 saisi dans le numéro de périphérique (scsi16) au lieu de la taille |
