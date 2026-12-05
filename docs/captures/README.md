@@ -75,3 +75,4 @@
 | 22-installateur-configuration-finale.png | Fin de l'installation : changement du mot de passe root puis Complete Install |
 | 23-installateur-installation-terminee.png | Installation terminée : arrêt de la VM pour retirer l'ISO avant le premier démarrage |
 | 24-premier-demarrage-chargeur.png | Premier démarrage d'OPNsense 26.7 depuis le disque |
+| 25-menu-console-attribution-par-defaut.png | Menu console : attribution par défaut inversée (LAN sur vtnet0, WAN sur vtnet1), à corriger |
