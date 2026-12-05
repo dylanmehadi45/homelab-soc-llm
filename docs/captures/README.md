@@ -32,3 +32,4 @@
 | 12-proxmox-console-premier-demarrage.png | Console après le premier démarrage |
 | 13-proxmox-interface-web-connexion.png | Page de connexion de l'interface web |
 | 14-proxmox-interface-web-datacenter.png | Interface web : vue Datacenter, Proxmox VE 9.3.1 |
+| 15-proxmox-verification-virtualisation-imbriquee.png | Vérification de la virtualisation imbriquée : 8 cœurs avec l'extension svm |
