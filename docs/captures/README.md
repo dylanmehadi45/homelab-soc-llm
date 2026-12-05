@@ -123,3 +123,4 @@
 | 13-erreur-interface-origin.png | Erreur de validation : le champ Interface (origin) ne doit pas être rempli sur une règle entrante |
 | 14-regle-binome-soc-haut.png | Règle Binôme vers zone SOC : interface TAILSCALE, origine any, Pass, In, IPv4, tout protocole |
 | 15-regle-binome-soc-bas.png | Règle Binôme vers zone SOC : source 100.64.0.0/10, destination SOC network |
+| 16-liste-regles-pare-feu.png | Liste des règles : règles par défaut de SOC, accès admin WAN, deux règles TAILSCALE journalisées |

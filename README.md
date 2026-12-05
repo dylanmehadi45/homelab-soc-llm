@@ -78,3 +78,16 @@ docs/
 | 5 décembre 2026 | Mise à jour d'OPNsense en 26.7.10p2, installation du plugin os-tailscale 1.4 (Tailscale 1.104.7) | Terminé |
 | 5 décembre 2026 | Tailscale sur OPNsense (100.122.71.6) : routes annoncées 10.10.10.0/24 et 192.168.5.10/32, interface TAILSCALE assignée | Terminé |
 | 5 décembre 2026 | Proxmox : route de retour permanente 100.64.0.0/10 via 192.168.5.20 | Terminé |
+| 5 décembre 2026 | Règles TAILSCALE journalisées : binôme vers Proxmox (TCP 8006) et vers la zone SOC | Terminé |
+
+## Règles de pare-feu
+
+| Interface | Source | Destination | Service | Rôle |
+|---|---|---|---|---|
+| WAN | 192.168.5.1/32 | This Firewall | TCP 443 | Administration d'OPNsense depuis le PC hôte |
+| TAILSCALE | 100.64.0.0/10 | 192.168.5.10/32 | TCP 8006 | Accès du binôme à Proxmox |
+| TAILSCALE | 100.64.0.0/10 | SOC net | Tous | Accès du binôme à la zone SOC |
+| SOC | SOC net | Tous | Tous | Règles par défaut d'OPNsense (à restreindre) |
+| VICTIMES, ATTAQUANT | | | | Aucune règle : tout est bloqué par défaut |
+
+Toutes les règles ajoutées sont journalisées.
