@@ -112,3 +112,4 @@
 | 02-opnsense-routes-annoncees.png | Routes annoncées par OPNsense : zone SOC 10.10.10.0/24 et Proxmox 192.168.5.10/32 |
 | 03-opnsense-tailscale-parametres.png | Paramètres du plugin : activé, port 41641, pas de nœud de sortie, pas d'acceptation de routes |
 | 04-opnsense-attribution-interfaces.png | Page des attributions d'interfaces avant l'ajout de tailscale0 |
+| 05-opnsense-ajout-interface-tailscale0.png | Ajout de l'interface tailscale0, sans adresse IPv4 et sans blocage des réseaux privés |
