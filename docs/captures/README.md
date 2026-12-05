@@ -71,3 +71,4 @@
 | 18-installateur-choix-clavier.png | Installateur OPNsense (bsdinstall) : choix du clavier |
 | 19-installateur-menu-installation.png | Menu de l'installateur OPNsense 26.7 : choix entre ZFS et UFS |
 | 20-installateur-choix-disque.png | Choix du disque d'installation : da0 (16 Go), pas le lecteur DVD cd0 |
+| 21-installateur-progression.png | Copie du système sur le disque en cours (90 %) |
