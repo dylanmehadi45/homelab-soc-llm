@@ -73,3 +73,4 @@
 | 20-installateur-choix-disque.png | Choix du disque d'installation : da0 (16 Go), pas le lecteur DVD cd0 |
 | 21-installateur-progression.png | Copie du système sur le disque en cours (90 %) |
 | 22-installateur-configuration-finale.png | Fin de l'installation : changement du mot de passe root puis Complete Install |
+| 23-installateur-installation-terminee.png | Installation terminée : arrêt de la VM pour retirer l'ISO avant le premier démarrage |
