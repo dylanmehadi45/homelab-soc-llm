@@ -56,3 +56,11 @@
 | 03-upload-iso-termine.png | ISO copiée dans /var/lib/vz/template/iso/ (TASK OK) |
 | 04-creation-vm-disque-erreur.png | Création de la VM : 16 saisi dans le numéro de périphérique (scsi16) au lieu de la taille |
 | 05-creation-vm-recapitulatif.png | Récapitulatif de la VM OPNsense : 2 cœurs, 2 Go, disque de 16 Go, carte réseau encore en e1000 |
+| 06-vm-onglet-general.png | Création de la VM : VM ID 100, nom opnsense |
+| 07-vm-onglet-os.png | ISO OPNsense 26.7, type de système Other |
+| 08-vm-onglet-system.png | Paramètres système par défaut (SeaBIOS, i440fx) |
+| 09-vm-onglet-disks.png | Disque corrigé : scsi0, 16 Go sur local-lvm |
+| 10-vm-onglet-cpu.png | 1 socket, 2 cœurs |
+| 11-vm-onglet-memory.png | 2048 Mo de RAM |
+| 12-vm-onglet-network-e1000.png | Carte réseau sur vmbr0, modèle encore en Intel E1000 |
+| 13-vm-onglet-confirm.png | Récapitulatif avant création |
