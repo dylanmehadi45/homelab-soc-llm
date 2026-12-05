@@ -98,3 +98,5 @@
 | 45-assistant-options.png | Assistant, options : un seul WAN, enregistrement DHCP/DNS automatique, pas d'IPsec |
 | 46-regle-wan-organisation.png | Création de la règle WAN : section Organisation |
 | 47-regle-wan-destination.png | Règle WAN : destination This Firewall, port HTTPS (443) |
+| 48-regle-wan-formulaire-haut.png | Règle WAN : interface WAN, Pass, In, IPv4, TCP |
+| 49-regle-wan-formulaire-bas.png | Règle WAN : source 192.168.5.1/32, destination This Firewall, port 443 |
