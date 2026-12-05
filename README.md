@@ -78,6 +78,7 @@ docs/
 | 5 décembre 2026 | Mise à jour d'OPNsense en 26.7.10p2, installation du plugin os-tailscale 1.4 (Tailscale 1.104.7) | Terminé |
 | 5 décembre 2026 | Tailscale sur OPNsense (100.122.71.6) : routes annoncées 10.10.10.0/24 et 192.168.5.10/32, interface TAILSCALE assignée | Terminé |
 | 5 décembre 2026 | Proxmox : route de retour permanente 100.64.0.0/10 via 192.168.5.20 | Terminé |
+| 5 décembre 2026 | Compte Proxmox du binôme (realm pve) avec droits limités à son pool, au stockage et au bridge vmbr1 | Terminé |
 | 5 décembre 2026 | Règles TAILSCALE journalisées : binôme vers Proxmox (TCP 8006) et vers la zone SOC | Terminé |
 
 ## Règles de pare-feu
@@ -100,3 +101,13 @@ Toutes les règles ajoutées sont journalisées.
 | 5 décembre 2026 | OPNsense comme pare-feu central entre les zones | Segmentation et journalisation de tous les flux entre zones |
 | 5 décembre 2026 | Accès du binôme par Tailscale installé sur OPNsense | Aucun port ouvert sur la box, trafic du binôme filtré et journalisé par le pare-feu |
 | 5 décembre 2026 | Proposition (à valider avec le binôme) : le LLM tourne sur une VM dédiée dans la zone SOC | Isolation du LLM, ressources réservées, gestion par le binôme dans son pool |
+
+## Comptes et droits Proxmox
+
+| Compte | Chemin | Rôle | Effet |
+|---|---|---|---|
+| root@pam | / | Administrator | Administration complète (Dylan) |
+| Binôme (realm pve) | /pool/pool-llm | PVEVMAdmin | Création et gestion de ses VM et conteneurs |
+| Binôme (realm pve) | /storage/local-lvm | PVEDatastoreUser | Création des disques |
+| Binôme (realm pve) | /storage/local | PVEDatastoreAdmin | Envoi d'ISO et de modèles de conteneurs |
+| Binôme (realm pve) | /sdn/zones/localnetwork/vmbr1 | PVESDNUser | Branchement sur la zone SOC uniquement |
