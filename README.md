@@ -28,7 +28,7 @@ Période : du 3 au 31 décembre 2026.
 
 ## VM OPNsense (VM 100)
 
-OPNsense 26.7, 2 vCPU, 2 Go de RAM, disque de 16 Go.
+OPNsense 26.7.10p2 (installé en 26.7, mis à jour le 5 décembre 2026), 2 vCPU, 2 Go de RAM, disque de 16 Go.
 
 | Carte | Bridge | Adresse MAC | Rôle prévu |
 |---|---|---|---|
@@ -55,6 +55,8 @@ docs/
     01-proxmox/    Installation de VMware et de Proxmox VE
     02-reseau/     Bridges et segmentation réseau
     03-opnsense/   Installation et configuration du pare-feu OPNsense
+  depannage/       Problèmes rencontrés, cause et correction
+  journaux/        Sorties de commandes et d'installations
 ```
 
 ## Journal
@@ -71,3 +73,4 @@ docs/
 | 5 décembre 2026 | Installation d'OPNsense 26.7 (UFS), attribution des interfaces et adressage | Terminé |
 | 5 décembre 2026 | Dépannage du WAN (adresse DHCP conservée, voir docs/depannage), assistant de configuration | Terminé |
 | 5 décembre 2026 | Règle WAN : accès HTTPS à l'administration d'OPNsense depuis le PC hôte uniquement (192.168.5.1), journalisée | Terminé |
+| 5 décembre 2026 | Mise à jour d'OPNsense en 26.7.10p2, installation du plugin os-tailscale 1.4 (Tailscale 1.104.7) | Terminé |

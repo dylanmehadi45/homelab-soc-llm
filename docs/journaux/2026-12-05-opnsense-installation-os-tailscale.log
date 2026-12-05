@@ -1,0 +1,34 @@
+***GOT REQUEST TO INSTALL***
+Currently running OPNsense 26.7.10p2 (amd64) at Sat Dec  5 21:42:45 UTC 2026
+Updating OPNsense repository catalogue...
+OPNsense repository is up to date.
+All repositories are up to date.
+The following 2 package(s) will be affected (of 0 checked):
+
+New packages to be INSTALLED:
+	os-tailscale: 1.4 [OPNsense]
+	tailscale: 1.104.7 [OPNsense]
+
+Number of packages to be installed: 2
+
+The process will require 40 MiB more space.
+13 MiB to be downloaded.
+[1/2] Fetching tailscale-1.104.7: .......... done
+[2/2] Fetching os-tailscale-1.4: .. done
+Checking integrity... done (0 conflicting)
+[1/2] Installing tailscale-1.104.7...
+[1/2] Extracting tailscale-1.104.7: ....... done
+[2/2] Installing os-tailscale-1.4...
+[2/2] Extracting os-tailscale-1.4: .......... done
+Stopping configd...done
+Starting configd.
+Migrated OPNsense\Tailscale\Settings from 0.0.0 to 1.0.0
+Reloading plugin configuration
+Flushing all caches...done.
+Configuring system logging...done.
+Reloading template OPNsense/Tailscale: OK
+
+
+Checking integrity... done (0 conflicting)
+Nothing to do.
+***DONE***
