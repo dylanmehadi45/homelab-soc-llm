@@ -64,3 +64,4 @@
 | 11-vm-onglet-memory.png | 2048 Mo de RAM |
 | 12-vm-onglet-network-e1000.png | Carte réseau sur vmbr0, modèle encore en Intel E1000 |
 | 13-vm-onglet-confirm.png | Récapitulatif avant création |
+| 14-vm-onglet-network-virtio.png | Carte réseau corrigée : modèle VirtIO sur vmbr0 |
