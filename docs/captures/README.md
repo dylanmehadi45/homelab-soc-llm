@@ -80,3 +80,4 @@
 | 27-attribution-interfaces-recapitulatif.png | Récapitulatif : WAN vtnet0, LAN vtnet1, OPT1 vtnet2, OPT2 vtnet3 |
 | 28-configuration-ip-choix-interface.png | Option 2 du menu : choix de l'interface à configurer (WAN en DHCP par défaut) |
 | 29-configuration-wan-dhcp.png | Configuration du WAN : refus du DHCP pour une IP fixe |
+| 30-configuration-opt2-passerelle-erreur.png | Erreur : passerelle saisie sur OPT2 (interface interne), configuration annulée et refaite |
