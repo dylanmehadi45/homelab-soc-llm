@@ -84,6 +84,7 @@ docs/
 | 5 décembre 2026 | Règles TAILSCALE journalisées : binôme vers Proxmox (TCP 8006) et vers la zone SOC | Terminé |
 | 5 décembre 2026 | Binôme invité dans le réseau Tailscale, accès à Proxmox validé à distance | Terminé |
 | 6 décembre 2026 | Alias RFC1918, règles VICTIMES : DNS vers OPNsense et Internet uniquement | Terminé |
+| 6 décembre 2026 | VM 201 ubuntu-victime créée (Ubuntu Server 26.04.1, 2 vCPU, 2 Go, 30 Go, vmbr2) | Terminé |
 
 ## Règles de pare-feu
 
