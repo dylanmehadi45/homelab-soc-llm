@@ -154,3 +154,4 @@
 | 19-installateur-miroir-joignable.png | Test du miroir réussi (archive.ubuntu.com atteint) : DNS et accès Internet de la zone Victimes validés |
 | 20-installateur-stockage.png | Stockage : disque entier de 30 Go en LVM, sans chiffrement LUKS |
 | 21-installateur-resume-stockage.png | Résumé du stockage : / de 14 Go sur LVM, 14 Go libres dans le groupe ubuntu-vg, /boot de 2 Go |
+| 22-installateur-menu-point-montage.png | Menu du point de montage / : seule l'option Démonter, la taille se modifie sur le volume logique |
