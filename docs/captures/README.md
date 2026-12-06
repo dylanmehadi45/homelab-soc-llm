@@ -184,3 +184,4 @@
 | 08-regle-attaquant-internet-sans-inversion.png | Erreur évitée : Invert Destination non coché, la règle aurait autorisé l'attaquant vers tous les réseaux privés, dont le SOC |
 | 09-regle-attaquant-internet-corrigee.png | Règle corrigée : Invert Destination coché, destination RFC1918, donc Internet uniquement |
 | 10-liste-regles-attaquant.png | Règles ATTAQUANT : DNS vers OPNsense, vers la zone Victimes, et Internet uniquement (! RFC1918) |
+| 11-bridges-proxmox-actifs.png | Bridges Proxmox : vmbr1 SOC, vmbr2 Victimes, vmbr3 Attaquant, tous actifs |
