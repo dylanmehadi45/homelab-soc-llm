@@ -175,3 +175,5 @@
 | Fichier | Contenu |
 |---|---|
 | 01-iso-kali-proxmox.png | ISO kali-linux-2026.3-installer-amd64 envoyée dans Proxmox |
+| 02-regle-dns-attaquant-haut.png | Règle DNS de l'attaquant : interface ATTAQUANT, Pass, In, IPv4, TCP/UDP |
+| 03-regle-dns-attaquant-bas.png | Règle DNS de l'attaquant : ATTAQUANT network vers This Firewall, port 53 |
