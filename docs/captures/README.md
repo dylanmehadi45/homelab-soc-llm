@@ -187,3 +187,4 @@
 | 11-bridges-proxmox-actifs.png | Bridges Proxmox : vmbr1 SOC, vmbr2 Victimes, vmbr3 Attaquant, tous actifs |
 | 12-vm-kali-hardware-initial.png | VM 301 kali-attaquant créée : 4 Go, 2 cœurs, 40 Go, vmbr3 (pare-feu Proxmox et Discard à corriger) |
 | 13-vm-kali-options.png | Options de la VM 301 : agent QEMU activé, KVM actif, démarrage sur le disque puis l'ISO |
+| 14-installateur-texte-langues.png | Installateur Kali en mode texte : liste des langues (suite de la liste) |
