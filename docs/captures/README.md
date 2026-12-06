@@ -180,3 +180,5 @@
 | 04-regle-attaquant-vers-victimes.png | Règle Attaquant vers zone Victimes : tout protocole, journalisée |
 | 05-regle-attaquant-victimes-haut.png | Règle Attaquant vers zone Victimes : description et interface ATTAQUANT |
 | 06-regle-attaquant-victimes-bas.png | Règle Attaquant vers zone Victimes : formulaire complet avant enregistrement |
+| 07-regle-attaquant-internet-haut.png | Règle Attaquant vers Internet uniquement : interface ATTAQUANT, tout protocole |
+| 08-regle-attaquant-internet-sans-inversion.png | Erreur évitée : Invert Destination non coché, la règle aurait autorisé l'attaquant vers tous les réseaux privés, dont le SOC |
