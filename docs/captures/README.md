@@ -161,3 +161,4 @@
 | 26-installateur-ubuntu-pro.png | Ubuntu Pro non activé (Skip for now) |
 | 27-installateur-ssh.png | Configuration SSH : serveur OpenSSH à installer, authentification par mot de passe conservée pour le scénario de bruteforce |
 | 28-installateur-snaps.png | Aucun snap supplémentaire installé |
+| 29-verification-ip-ping-passerelle.png | ens18 en 10.10.20.10/24 ; le ping vers OPNsense (10.10.20.1) est bloqué car aucune règle n'autorise l'ICMP vers le pare-feu |
