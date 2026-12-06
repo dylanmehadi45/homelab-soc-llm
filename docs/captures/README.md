@@ -128,3 +128,9 @@
 | 18-opnsense-tailscale-pair-binome.png | Le PC Windows du binôme apparaît comme pair Tailscale (100.94.194.4) |
 | 19-console-tailscale-machines.png | Console Tailscale : opnsense et le PC du binôme (comptes masqués), routes annoncées en attente d'approbation |
 | 20-console-tailscale-routes-approuvees.png | Routes 10.10.10.0/24 et 192.168.5.10/32 approuvées dans la console Tailscale |
+
+## 05-ubuntu-victime : victime Linux (6 décembre 2026)
+
+| Fichier | Contenu |
+|---|---|
+| 01-alias-rfc1918.png | Alias RFC1918 : 10.0.0.0/8, 172.16.0.0/12, 192.168.0.0/16 |
