@@ -152,3 +152,4 @@
 | 17-installateur-ipv4-rempli.png | IP fixe 10.10.20.10/24, passerelle et DNS 10.10.20.1 (OPNsense) |
 | 18-installateur-reseau-statique.png | ens18 configurée en statique 10.10.20.10/24 |
 | 19-installateur-miroir-joignable.png | Test du miroir réussi (archive.ubuntu.com atteint) : DNS et accès Internet de la zone Victimes validés |
+| 20-installateur-stockage.png | Stockage : disque entier de 30 Go en LVM, sans chiffrement LUKS |
