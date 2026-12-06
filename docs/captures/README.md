@@ -153,3 +153,4 @@
 | 18-installateur-reseau-statique.png | ens18 configurée en statique 10.10.20.10/24 |
 | 19-installateur-miroir-joignable.png | Test du miroir réussi (archive.ubuntu.com atteint) : DNS et accès Internet de la zone Victimes validés |
 | 20-installateur-stockage.png | Stockage : disque entier de 30 Go en LVM, sans chiffrement LUKS |
+| 21-installateur-resume-stockage.png | Résumé du stockage : / de 14 Go sur LVM, 14 Go libres dans le groupe ubuntu-vg, /boot de 2 Go |
