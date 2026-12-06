@@ -58,6 +58,7 @@ docs/
     03-opnsense/   Installation et configuration du pare-feu OPNsense
     04-tailscale/  Accès à distance du binôme via Tailscale
     05-ubuntu-victime/  Victime Linux et ouverture d'Internet pour la zone Victimes
+    06-kali/       Machine attaquante Kali Linux
   checklist.md     Avancement du projet, tâche par tâche
   depannage/       Problèmes rencontrés, cause et correction
   journaux/        Sorties de commandes et d'installations

@@ -169,3 +169,9 @@
 | 34-vm-redemarree-iso-retiree.png | ISO retirée, port série actif, VM arrêtée puis redémarrée |
 | 35-console-xterm-hostnamectl.png | Console xterm.js avec copier-coller : ubuntu-victime, Ubuntu 26.04.1 LTS, noyau 7.0.0-44, virtualisation KVM |
 | 36-snapshot-base-propre.png | Snapshot base_propre de la VM 201, avec l'état de la mémoire |
+
+## 06-kali : machine attaquante (6 décembre 2026)
+
+| Fichier | Contenu |
+|---|---|
+| 01-iso-kali-proxmox.png | ISO kali-linux-2026.3-installer-amd64 envoyée dans Proxmox |
