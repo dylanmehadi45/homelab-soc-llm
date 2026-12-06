@@ -23,7 +23,7 @@ Période : du 3 au 31 décembre 2026.
 |---|---|---|---|
 | vmbr0 | Administration et WAN | 192.168.5.0/24 | Accès à Proxmox, WAN d'OPNsense |
 | vmbr1 | SOC | 10.10.10.0/24 | Wazuh, LLM |
-| vmbr2 | Victimes | 10.10.20.0/24 | Ubuntu Server, Windows |
+| vmbr2 | Victimes | 10.10.20.0/24 | Ubuntu Server (10.10.20.10), Windows |
 | vmbr3 | Attaquant | 10.10.30.0/24 | Kali Linux |
 
 ## VM OPNsense (VM 100)
@@ -85,6 +85,7 @@ docs/
 | 5 décembre 2026 | Binôme invité dans le réseau Tailscale, accès à Proxmox validé à distance | Terminé |
 | 6 décembre 2026 | Alias RFC1918, règles VICTIMES : DNS vers OPNsense et Internet uniquement | Terminé |
 | 6 décembre 2026 | VM 201 ubuntu-victime créée (Ubuntu Server 26.04.1, 2 vCPU, 2 Go, 30 Go, vmbr2) | Terminé |
+| 6 décembre 2026 | Ubuntu installé : IP fixe 10.10.20.10, OpenSSH avec mot de passe (volontaire, scénario de bruteforce), système à jour, agent QEMU, console xterm.js | Terminé |
 
 ## Règles de pare-feu
 

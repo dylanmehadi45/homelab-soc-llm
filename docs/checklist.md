@@ -1,6 +1,6 @@
 # Checklist du projet
 
-Mise à jour : 6 décembre 2026
+Mise à jour : 6 décembre 2026, 22 h
 
 ## Cadrage et organisation (3 décembre)
 
@@ -50,7 +50,11 @@ Mise à jour : 6 décembre 2026
 
 ## À venir
 
-- [ ] VM Ubuntu Server (victime Linux), zone Victimes (butoir 7 décembre)
+- [x] Règles VICTIMES : DNS vers OPNsense et Internet uniquement (alias RFC1918)
+- [x] VM 201 Ubuntu Server 26.04.1 (victime Linux) : 10.10.20.10, SSH, à jour, agent QEMU, console xterm.js
+- [ ] Snapshot de la VM 201 « base propre »
+- [ ] Comprendre l'échec du DHCP dans la zone Victimes (serveur DHCP d'OPNsense)
+- [ ] Optionnel : règle ICMP des victimes vers OPNsense pour le dépannage
 - [ ] VM Windows avec Sysmon (victime Windows), zone Victimes (butoir 7 décembre)
 - [ ] VM Kali Linux, zone Attaquant (butoir 7 décembre)
 - [ ] Wazuh all-in-one dans la zone SOC (butoir 12 décembre, jalon critique pour la partie LLM)
