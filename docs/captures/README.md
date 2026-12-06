@@ -139,3 +139,4 @@
 | 04-regles-zone-victimes.png | Règles VICTIMES : DNS vers OPNsense et accès à Internet uniquement (! RFC1918) |
 | 05-regles-victimes-description.png | Description ajoutée à la règle DNS des victimes |
 | 06-somme-sha256-iso-ubuntu.png | Somme SHA256 de l'ISO ubuntu-26.04.1-live-server-amd64.iso |
+| 07-creation-vm-iso-absente.png | Création de la VM : l'ISO d'Ubuntu n'est pas encore dans le stockage local |
