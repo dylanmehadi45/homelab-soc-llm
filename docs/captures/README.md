@@ -148,3 +148,4 @@
 | 13-installateur-type-installation.png | Installateur Ubuntu : installation Ubuntu Server standard, sans pilotes tiers |
 | 14-installateur-reseau-dhcp-echec.png | Configuration réseau : échec de l'autoconfiguration DHCP sur ens18, passage en IP fixe |
 | 15-installateur-menu-ens18.png | Menu de l'interface ens18 : Edit IPv4 |
+| 16-installateur-ipv4-manuel.png | Formulaire IPv4 en mode manuel |
