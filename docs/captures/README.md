@@ -150,3 +150,4 @@
 | 15-installateur-menu-ens18.png | Menu de l'interface ens18 : Edit IPv4 |
 | 16-installateur-ipv4-manuel.png | Formulaire IPv4 en mode manuel |
 | 17-installateur-ipv4-rempli.png | IP fixe 10.10.20.10/24, passerelle et DNS 10.10.20.1 (OPNsense) |
+| 18-installateur-reseau-statique.png | ens18 configurée en statique 10.10.20.10/24 |
