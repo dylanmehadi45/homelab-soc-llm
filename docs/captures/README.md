@@ -185,3 +185,4 @@
 | 09-regle-attaquant-internet-corrigee.png | Règle corrigée : Invert Destination coché, destination RFC1918, donc Internet uniquement |
 | 10-liste-regles-attaquant.png | Règles ATTAQUANT : DNS vers OPNsense, vers la zone Victimes, et Internet uniquement (! RFC1918) |
 | 11-bridges-proxmox-actifs.png | Bridges Proxmox : vmbr1 SOC, vmbr2 Victimes, vmbr3 Attaquant, tous actifs |
+| 12-vm-kali-hardware-initial.png | VM 301 kali-attaquant créée : 4 Go, 2 cœurs, 40 Go, vmbr3 (pare-feu Proxmox et Discard à corriger) |
