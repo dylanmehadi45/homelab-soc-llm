@@ -83,6 +83,7 @@ docs/
 | 5 décembre 2026 | Compte Proxmox du binôme (realm pve) avec droits limités à son pool, au stockage et au bridge vmbr1 | Terminé |
 | 5 décembre 2026 | Règles TAILSCALE journalisées : binôme vers Proxmox (TCP 8006) et vers la zone SOC | Terminé |
 | 5 décembre 2026 | Binôme invité dans le réseau Tailscale, accès à Proxmox validé à distance | Terminé |
+| 6 décembre 2026 | Alias RFC1918, règles VICTIMES : DNS vers OPNsense et Internet uniquement | Terminé |
 
 ## Règles de pare-feu
 
@@ -92,7 +93,9 @@ docs/
 | TAILSCALE | 100.64.0.0/10 | 192.168.5.10/32 | TCP 8006 | Accès du binôme à Proxmox |
 | TAILSCALE | 100.64.0.0/10 | SOC net | Tous | Accès du binôme à la zone SOC |
 | SOC | SOC net | Tous | Tous | Règles par défaut d'OPNsense (à restreindre) |
-| VICTIMES, ATTAQUANT | | | | Aucune règle : tout est bloqué par défaut |
+| VICTIMES | VICTIMES net | This Firewall | TCP/UDP 53 | DNS des victimes vers OPNsense |
+| VICTIMES | VICTIMES net | Tout sauf l'alias RFC1918 | Tous | Accès à Internet uniquement, pas aux autres zones ni au réseau domestique |
+| ATTAQUANT | | | | Aucune règle : tout est bloqué par défaut |
 
 Toutes les règles ajoutées sont journalisées.
 
