@@ -57,6 +57,7 @@ docs/
     02-reseau/     Bridges et segmentation réseau
     03-opnsense/   Installation et configuration du pare-feu OPNsense
     04-tailscale/  Accès à distance du binôme via Tailscale
+  checklist.md     Avancement du projet, tâche par tâche
   depannage/       Problèmes rencontrés, cause et correction
   journaux/        Sorties de commandes et d'installations
 ```

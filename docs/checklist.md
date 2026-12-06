@@ -1,0 +1,60 @@
+# Checklist du projet
+
+Mise à jour : 6 décembre 2026
+
+## Cadrage et organisation (3 décembre)
+
+- [x] Prompt d'encadrement du projet (Proxmox, Wazuh, LLM, binôme)
+- [x] Architecture cible : zones SOC, Victimes, Attaquant derrière un pare-feu
+- [x] Tableaux de suivi monday.com (partie SOC et partie LLM), fin du projet au 31 décembre
+- [x] Dépôt GitHub privé homelab-soc-llm (captures, journal, dépannage)
+
+## Infrastructure Proxmox (5 décembre)
+
+- [x] VMware Workstation Pro 26H1 sur le PC hôte (Ryzen 5 7500F, 32 Go, SSD NVMe)
+- [x] Hyper-V désactivé pour permettre la virtualisation imbriquée
+- [x] VM Proxmox : 8 vCPU, 20 Go de RAM, 250 Go, réseau NAT
+- [x] Proxmox VE 9.3.1 installé, IP fixe 192.168.5.10
+- [x] Virtualisation imbriquée vérifiée (8 cœurs avec svm)
+- [x] Dépôts Debian et pve-no-subscription, mise à jour, noyau 7.0.14-32
+- [ ] Snapshot VMware « Proxmox 9.3.1 installé et à jour » (à vérifier)
+
+## Réseau (5 décembre)
+
+- [x] Bridges vmbr1 (SOC), vmbr2 (Victimes), vmbr3 (Attaquant), sans IP ni port physique
+
+## OPNsense (5 décembre)
+
+- [x] VM 100 : 2 vCPU, 2 Go, 16 Go, quatre cartes VirtIO
+- [x] OPNsense installé (UFS), puis mis à jour en 26.7.10p2
+- [x] Interfaces : WAN 192.168.5.20, SOC 10.10.10.1, VICTIMES 10.10.20.1, ATTAQUANT 10.10.30.1
+- [x] DHCP sur les trois zones (.100 à .200)
+- [x] Dépannage : IP fixe du WAN non appliquée (corrigé par redémarrage)
+- [x] Accès d'administration HTTPS limité au PC hôte (192.168.5.1), journalisé
+- [ ] Snapshot Proxmox opnsense_base (à vérifier)
+- [ ] Restreindre les règles par défaut de la zone SOC (après Wazuh)
+- [ ] Règles entre zones : agents des victimes vers Wazuh, attaquant bloqué vers le SOC (après création des VM)
+
+## Accès à distance (5 décembre)
+
+- [x] Plugin os-tailscale 1.4 sur OPNsense, adresse Tailscale 100.122.71.6
+- [x] Routes annoncées et approuvées : 10.10.10.0/24 et 192.168.5.10/32
+- [x] Interface TAILSCALE et règles journalisées (Proxmox port 8006, zone SOC)
+- [x] Route de retour permanente sur Proxmox (100.64.0.0/10 via 192.168.5.20)
+- [x] Binôme invité dans Tailscale, accès à Proxmox validé
+- [x] Compte Proxmox du binôme avec droits limités (pool-llm, stockage, vmbr1)
+- [ ] Désactiver l'expiration de la clé d'opnsense dans la console Tailscale (à vérifier)
+- [ ] Préciser la cause du blocage d'accès du binôme dans le journal de dépannage
+- [ ] Règle d'administration d'OPNsense depuis un PC distant de Dylan (si besoin)
+- [ ] Mise en veille de Windows désactivée sur le PC hôte
+
+## À venir
+
+- [ ] VM Ubuntu Server (victime Linux), zone Victimes (butoir 7 décembre)
+- [ ] VM Windows avec Sysmon (victime Windows), zone Victimes (butoir 7 décembre)
+- [ ] VM Kali Linux, zone Attaquant (butoir 7 décembre)
+- [ ] Wazuh all-in-one dans la zone SOC (butoir 12 décembre, jalon critique pour la partie LLM)
+- [ ] Agents Wazuh sur les victimes, journaux d'OPNsense vers Wazuh
+- [ ] Scénarios d'attaque et règles de détection (13 au 27 décembre)
+- [ ] Partie LLM : VM dédiée dans la zone SOC (binôme)
+- [ ] Documentation et démo (28 au 31 décembre)
