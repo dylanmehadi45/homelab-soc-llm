@@ -146,3 +146,4 @@
 | 11-vm-hardware-corrige.png | Matériel corrigé : Discard activé, carte réseau sans pare-feu Proxmox |
 | 12-vm-options-agent-qemu.png | Options de la VM : agent QEMU activé, virtualisation KVM active |
 | 13-installateur-type-installation.png | Installateur Ubuntu : installation Ubuntu Server standard, sans pilotes tiers |
+| 14-installateur-reseau-dhcp-echec.png | Configuration réseau : échec de l'autoconfiguration DHCP sur ens18, passage en IP fixe |
