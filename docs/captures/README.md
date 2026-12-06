@@ -137,3 +137,4 @@
 | 02-regles-avant-zone-victimes.png | Liste des règles avant l'ouverture de la zone Victimes : aucune règle VICTIMES |
 | 03-regle-dns-victimes.png | Règle DNS des victimes : TCP/UDP de VICTIMES network vers This Firewall, port 53, journalisée |
 | 04-regles-zone-victimes.png | Règles VICTIMES : DNS vers OPNsense et accès à Internet uniquement (! RFC1918) |
+| 05-regles-victimes-description.png | Description ajoutée à la règle DNS des victimes |
