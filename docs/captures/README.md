@@ -178,3 +178,5 @@
 | 02-regle-dns-attaquant-haut.png | Règle DNS de l'attaquant : interface ATTAQUANT, Pass, In, IPv4, TCP/UDP |
 | 03-regle-dns-attaquant-bas.png | Règle DNS de l'attaquant : ATTAQUANT network vers This Firewall, port 53 |
 | 04-regle-attaquant-vers-victimes.png | Règle Attaquant vers zone Victimes : tout protocole, journalisée |
+| 05-regle-attaquant-victimes-haut.png | Règle Attaquant vers zone Victimes : description et interface ATTAQUANT |
+| 06-regle-attaquant-victimes-bas.png | Règle Attaquant vers zone Victimes : formulaire complet avant enregistrement |
