@@ -58,7 +58,8 @@ Mise à jour : 6 décembre 2026, 22 h 30
 - [ ] VM Windows avec Sysmon (victime Windows), zone Victimes (butoir 7 décembre)
 - [x] Règles ATTAQUANT : DNS, accès à la zone Victimes, Internet uniquement (! RFC1918)
 - [x] VM 301 kali-attaquant créée (Kali 2026.3, 2 vCPU, 4 Go, 40 Go, vmbr3), agent QEMU activé
-- [ ] Vérifier sur la VM 301 : pare-feu Proxmox décoché sur net0, Discard sur le disque
+- [x] VM 301 : pare-feu Proxmox décoché sur net0 (vérifié)
+- [ ] VM 301 : Discard sur le disque (à vérifier)
 - [ ] Installer Kali (Graphical install, IP fixe 10.10.30.10, passerelle et DNS 10.10.30.1), puis snapshot
 - [ ] Retirer l'ISO de la VM 301 après l'installation
 - [ ] Wazuh all-in-one dans la zone SOC (butoir 12 décembre, jalon critique pour la partie LLM)
