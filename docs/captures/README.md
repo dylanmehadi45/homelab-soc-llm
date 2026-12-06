@@ -141,3 +141,4 @@
 | 06-somme-sha256-iso-ubuntu.png | Somme SHA256 de l'ISO ubuntu-26.04.1-live-server-amd64.iso |
 | 07-creation-vm-iso-absente.png | Création de la VM : l'ISO d'Ubuntu n'est pas encore dans le stockage local |
 | 08-vm-onglet-system.png | Onglet System : contrôleur VirtIO SCSI single, agent QEMU à cocher |
+| 09-vm-onglet-disks.png | Onglet Disks : scsi0 de 30 Go sur local-lvm, IO thread activé |
