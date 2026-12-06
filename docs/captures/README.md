@@ -160,3 +160,4 @@
 | 25-installateur-profil.png | Profil : serveur ubuntu-victime, utilisateur adminlab (mot de passe masqué) |
 | 26-installateur-ubuntu-pro.png | Ubuntu Pro non activé (Skip for now) |
 | 27-installateur-ssh.png | Configuration SSH : serveur OpenSSH à installer, authentification par mot de passe conservée pour le scénario de bruteforce |
+| 28-installateur-snaps.png | Aucun snap supplémentaire installé |
