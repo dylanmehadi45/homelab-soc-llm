@@ -87,6 +87,7 @@ docs/
 | 6 décembre 2026 | Alias RFC1918, règles VICTIMES : DNS vers OPNsense et Internet uniquement | Terminé |
 | 6 décembre 2026 | VM 201 ubuntu-victime créée (Ubuntu Server 26.04.1, 2 vCPU, 2 Go, 30 Go, vmbr2) | Terminé |
 | 6 décembre 2026 | Ubuntu installé : IP fixe 10.10.20.10, OpenSSH avec mot de passe (volontaire, scénario de bruteforce), système à jour, agent QEMU, console xterm.js | Terminé |
+| 6 décembre 2026 | Règles ATTAQUANT : DNS, accès à la zone Victimes, Internet uniquement | Terminé |
 
 ## Règles de pare-feu
 
@@ -98,7 +99,9 @@ docs/
 | SOC | SOC net | Tous | Tous | Règles par défaut d'OPNsense (à restreindre) |
 | VICTIMES | VICTIMES net | This Firewall | TCP/UDP 53 | DNS des victimes vers OPNsense |
 | VICTIMES | VICTIMES net | Tout sauf l'alias RFC1918 | Tous | Accès à Internet uniquement, pas aux autres zones ni au réseau domestique |
-| ATTAQUANT | | | | Aucune règle : tout est bloqué par défaut |
+| ATTAQUANT | ATTAQUANT net | This Firewall | TCP/UDP 53 | DNS de l'attaquant vers OPNsense |
+| ATTAQUANT | ATTAQUANT net | VICTIMES net | Tous | Attaques vers la zone Victimes |
+| ATTAQUANT | ATTAQUANT net | Tout sauf l'alias RFC1918 | Tous | Accès à Internet uniquement ; zone SOC, Proxmox et réseau domestique inaccessibles |
 
 Toutes les règles ajoutées sont journalisées.
 
