@@ -156,3 +156,4 @@
 | 21-installateur-resume-stockage.png | Résumé du stockage : / de 14 Go sur LVM, 14 Go libres dans le groupe ubuntu-vg, /boot de 2 Go |
 | 22-installateur-menu-point-montage.png | Menu du point de montage / : seule l'option Démonter, la taille se modifie sur le volume logique |
 | 23-installateur-agrandissement-lv.png | Volume logique ubuntu-lv agrandi à 27,996 Go (ext4, monté sur /) |
+| 24-installateur-stockage-final.png | Stockage final : / de 28 Go en LVM, /boot de 2 Go, plus d'espace libre |
