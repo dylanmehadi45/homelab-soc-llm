@@ -142,3 +142,4 @@
 | 07-creation-vm-iso-absente.png | Création de la VM : l'ISO d'Ubuntu n'est pas encore dans le stockage local |
 | 08-vm-onglet-system.png | Onglet System : contrôleur VirtIO SCSI single, agent QEMU à cocher |
 | 09-vm-onglet-disks.png | Onglet Disks : scsi0 de 30 Go sur local-lvm, IO thread activé |
+| 10-vm-hardware-initial.png | VM 201 créée : 2 Go, 2 cœurs, disque de 30 Go, carte sur vmbr2 (pare-feu Proxmox et Discard à corriger) |
