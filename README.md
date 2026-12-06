@@ -24,7 +24,7 @@ Période : du 3 au 31 décembre 2026.
 | vmbr0 | Administration et WAN | 192.168.5.0/24 | Accès à Proxmox, WAN d'OPNsense |
 | vmbr1 | SOC | 10.10.10.0/24 | Wazuh, LLM |
 | vmbr2 | Victimes | 10.10.20.0/24 | Ubuntu Server (10.10.20.10), Windows |
-| vmbr3 | Attaquant | 10.10.30.0/24 | Kali Linux |
+| vmbr3 | Attaquant | 10.10.30.0/24 | Kali Linux (10.10.30.10 prévu) |
 
 ## VM OPNsense (VM 100)
 
@@ -88,6 +88,7 @@ docs/
 | 6 décembre 2026 | VM 201 ubuntu-victime créée (Ubuntu Server 26.04.1, 2 vCPU, 2 Go, 30 Go, vmbr2) | Terminé |
 | 6 décembre 2026 | Ubuntu installé : IP fixe 10.10.20.10, OpenSSH avec mot de passe (volontaire, scénario de bruteforce), système à jour, agent QEMU, console xterm.js | Terminé |
 | 6 décembre 2026 | Règles ATTAQUANT : DNS, accès à la zone Victimes, Internet uniquement | Terminé |
+| 6 décembre 2026 | VM 301 kali-attaquant créée (Kali 2026.3, 2 vCPU, 4 Go, 40 Go, vmbr3), installation à faire | En cours |
 
 ## Règles de pare-feu
 

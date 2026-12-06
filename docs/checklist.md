@@ -1,6 +1,6 @@
 # Checklist du projet
 
-Mise à jour : 6 décembre 2026, 22 h
+Mise à jour : 6 décembre 2026, 22 h 30
 
 ## Cadrage et organisation (3 décembre)
 
@@ -56,7 +56,11 @@ Mise à jour : 6 décembre 2026, 22 h
 - [ ] Comprendre l'échec du DHCP dans la zone Victimes (serveur DHCP d'OPNsense)
 - [ ] Optionnel : règle ICMP des victimes vers OPNsense pour le dépannage
 - [ ] VM Windows avec Sysmon (victime Windows), zone Victimes (butoir 7 décembre)
-- [ ] VM Kali Linux, zone Attaquant (butoir 7 décembre)
+- [x] Règles ATTAQUANT : DNS, accès à la zone Victimes, Internet uniquement (! RFC1918)
+- [x] VM 301 kali-attaquant créée (Kali 2026.3, 2 vCPU, 4 Go, 40 Go, vmbr3), agent QEMU activé
+- [ ] Vérifier sur la VM 301 : pare-feu Proxmox décoché sur net0, Discard sur le disque
+- [ ] Installer Kali (Graphical install, IP fixe 10.10.30.10, passerelle et DNS 10.10.30.1), puis snapshot
+- [ ] Retirer l'ISO de la VM 301 après l'installation
 - [ ] Wazuh all-in-one dans la zone SOC (butoir 12 décembre, jalon critique pour la partie LLM)
 - [ ] Agents Wazuh sur les victimes, journaux d'OPNsense vers Wazuh
 - [ ] Scénarios d'attaque et règles de détection (13 au 27 décembre)
