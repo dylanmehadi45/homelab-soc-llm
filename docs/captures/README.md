@@ -134,3 +134,4 @@
 | Fichier | Contenu |
 |---|---|
 | 01-alias-rfc1918.png | Alias RFC1918 : 10.0.0.0/8, 172.16.0.0/12, 192.168.0.0/16 |
+| 02-regles-avant-zone-victimes.png | Liste des règles avant l'ouverture de la zone Victimes : aucune règle VICTIMES |
