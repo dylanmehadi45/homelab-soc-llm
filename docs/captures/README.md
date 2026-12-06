@@ -163,3 +163,4 @@
 | 28-installateur-snaps.png | Aucun snap supplémentaire installé |
 | 29-verification-ip-ping-passerelle.png | ens18 en 10.10.20.10/24 ; le ping vers OPNsense (10.10.20.1) est bloqué car aucune règle n'autorise l'ICMP vers le pare-feu |
 | 30-verification-dns-ssh.png | DNS fonctionnel (ubuntu.com résolu), ping de ubuntu.com sans réponse, serveur SSH actif sur le port 22 |
+| 31-mise-a-jour-agent-qemu.png | Mise à jour du système et installation de qemu-guest-agent ; erreur de frappe tty50 au lieu de ttyS0 pour la console série |
