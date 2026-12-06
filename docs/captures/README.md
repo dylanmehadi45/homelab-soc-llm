@@ -168,3 +168,4 @@
 | 33-correction-serial-getty.png | Correction : désactivation de tty50, activation de serial-getty@ttyS0 |
 | 34-vm-redemarree-iso-retiree.png | ISO retirée, port série actif, VM arrêtée puis redémarrée |
 | 35-console-xterm-hostnamectl.png | Console xterm.js avec copier-coller : ubuntu-victime, Ubuntu 26.04.1 LTS, noyau 7.0.0-44, virtualisation KVM |
+| 36-snapshot-base-propre.png | Snapshot base_propre de la VM 201, avec l'état de la mémoire |

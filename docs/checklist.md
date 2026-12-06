@@ -52,7 +52,7 @@ Mise à jour : 6 décembre 2026, 22 h
 
 - [x] Règles VICTIMES : DNS vers OPNsense et Internet uniquement (alias RFC1918)
 - [x] VM 201 Ubuntu Server 26.04.1 (victime Linux) : 10.10.20.10, SSH, à jour, agent QEMU, console xterm.js
-- [ ] Snapshot de la VM 201 « base propre »
+- [x] Snapshot base_propre de la VM 201 (disque et mémoire)
 - [ ] Comprendre l'échec du DHCP dans la zone Victimes (serveur DHCP d'OPNsense)
 - [ ] Optionnel : règle ICMP des victimes vers OPNsense pour le dépannage
 - [ ] VM Windows avec Sysmon (victime Windows), zone Victimes (butoir 7 décembre)
