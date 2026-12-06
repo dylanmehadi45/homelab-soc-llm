@@ -167,3 +167,4 @@
 | 32-ajout-port-serie.png | Port série serial0 ajouté (en orange : appliqué au prochain démarrage) pour la console xterm.js |
 | 33-correction-serial-getty.png | Correction : désactivation de tty50, activation de serial-getty@ttyS0 |
 | 34-vm-redemarree-iso-retiree.png | ISO retirée, port série actif, VM arrêtée puis redémarrée |
+| 35-console-xterm-hostnamectl.png | Console xterm.js avec copier-coller : ubuntu-victime, Ubuntu 26.04.1 LTS, noyau 7.0.0-44, virtualisation KVM |
