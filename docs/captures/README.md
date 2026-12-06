@@ -158,3 +158,4 @@
 | 23-installateur-agrandissement-lv.png | Volume logique ubuntu-lv agrandi à 27,996 Go (ext4, monté sur /) |
 | 24-installateur-stockage-final.png | Stockage final : / de 28 Go en LVM, /boot de 2 Go, plus d'espace libre |
 | 25-installateur-profil.png | Profil : serveur ubuntu-victime, utilisateur adminlab (mot de passe masqué) |
+| 26-installateur-ubuntu-pro.png | Ubuntu Pro non activé (Skip for now) |
