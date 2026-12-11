@@ -39,4 +39,8 @@ Créer la règle sur l'interface VICTIMES : Pass, IPv4, TCP, source VICTIMES net
 
 ## Vérification
 
-À compléter après la correction : `nc -zv -w 5 10.10.10.10 1515` depuis la victime, redémarrage de l'agent, agent Active dans le dashboard.
+| Test | Résultat |
+|---|---|
+| `nc -zv -w 5 10.10.10.10 1515` depuis la victime | Connection succeeded (capture 07-wazuh/31) |
+
+À compléter : redémarrage de l'agent, clé reçue, agent Active dans le dashboard.
