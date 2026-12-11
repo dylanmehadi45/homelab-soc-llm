@@ -230,3 +230,4 @@
 | 35-threat-hunting-premieres-alertes.png | Threat Hunting : 182 alertes, 4 échecs d'authentification, agents wazuh et ubuntu-victime, techniques ATT&CK Password Guessing et Sudo and Sudo Caching |
 | 36-role-soc-lecture-seule-tenant-rw.png | Rôle indexer soc_lecture_seule créé (cluster_composite_ops_ro, read sur *) ; tenant global_tenant resté en Read and Write, à corriger en Read only |
 | 37-role-soc-lecture-seule-tenant-ro.png | Rôle soc_lecture_seule corrigé : tenant global_tenant en Read only |
+| 38-role-mapped-user-binome-llm.png | Compte binome-llm associé au rôle indexer soc_lecture_seule |
