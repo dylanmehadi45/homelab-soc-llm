@@ -203,3 +203,4 @@
 | 08-installateur-stockage-final.png | Stockage final : / de 78 Go en LVM, /boot de 2 Go |
 | 09-installateur-profil-vide.png | Écran du profil avant saisie |
 | 10-installation-en-cours.png | Installation d'Ubuntu en cours sur la VM Wazuh |
+| 11-mise-a-jour-console-serie.png | Système mis à jour, console série serial-getty@ttyS0 activée |
