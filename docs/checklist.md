@@ -50,25 +50,37 @@ Mise à jour : 11 décembre 2026
 
 ## À venir
 
-- [x] Règles VICTIMES : DNS vers OPNsense et Internet uniquement (alias RFC1918)
-- [x] VM 201 Ubuntu Server 26.04.1 (victime Linux) : 10.10.20.10, SSH, à jour, agent QEMU, console xterm.js
-- [x] Snapshot base_propre de la VM 201 (disque et mémoire)
-- [ ] Comprendre l'échec du DHCP dans la zone Victimes (serveur DHCP d'OPNsense) : il fonctionne dans la zone SOC (10.10.10.166 attribuée à la VM Wazuh), donc à comparer avec la configuration de VICTIMES
-- [ ] Optionnel : règle ICMP des victimes vers OPNsense pour le dépannage
-- [ ] VM Windows avec Sysmon (victime Windows), zone Victimes (butoir 7 décembre)
-- [x] Règles ATTAQUANT : DNS, accès à la zone Victimes, Internet uniquement (! RFC1918)
-- [x] VM 301 kali-attaquant créée (Kali 2026.3, 2 vCPU, 4 Go, 40 Go, vmbr3), agent QEMU activé
-- [x] VM 301 : pare-feu Proxmox décoché sur net0 (vérifié)
-- [ ] VM 301 : Discard sur le disque (à vérifier)
-- [ ] Installer Kali (Graphical install, IP fixe 10.10.30.10, passerelle et DNS 10.10.30.1), puis snapshot
-- [ ] Retirer l'ISO de la VM 301 après l'installation
-- [x] VM 110 Wazuh : Ubuntu 26.04.1, 10.10.10.10, 4 vCPU, 8 Go, 80 Go
-- [x] Wazuh 4.14.11 all-in-one installé (11 décembre, jalon du 12 décembre tenu)
-- [ ] Connexion au dashboard https://10.10.10.10 depuis le PC hôte
-- [ ] Désactiver le dépôt Wazuh pour éviter les mises à jour accidentelles
-- [ ] Snapshot de la VM 110 après installation
-- [ ] Changer le mot de passe admin du dashboard (affiché en partie lors de l'installation)
-- [ ] Agents Wazuh sur les victimes, journaux d'OPNsense vers Wazuh
-- [ ] Scénarios d'attaque et règles de détection (13 au 27 décembre)
-- [ ] Partie LLM : VM dédiée dans la zone SOC (binôme)
-- [ ] Documentation et démo (28 au 31 décembre)
+### Finir Wazuh (11 au 12 décembre)
+- [ ] Compte Wazuh pour le binôme et accès aux alertes pour son script
+- [ ] Règle VICTIMES vers Wazuh : TCP 1514 et 1515 vers 10.10.10.10
+- [ ] Agent Wazuh sur ubuntu-victime
+- [ ] Journaux d'OPNsense envoyés à Wazuh (syslog)
+- [ ] Restreindre les règles par défaut de la zone SOC
+
+### Machines restantes (12 au 13 décembre)
+- [ ] Installer Kali (10.10.30.10), Discard sur le disque, snapshot
+- [ ] VM Windows (victime), Sysmon et agent Wazuh, snapshot
+
+### Scénarios d'attaque (13 au 20 décembre)
+- [ ] Reconnaissance réseau depuis Kali
+- [ ] Bruteforce SSH sur ubuntu-victime
+- [ ] Élévation de privilèges
+- [ ] Persistance (Atomic Red Team)
+- [ ] Mouvement latéral simple
+- [ ] Transmettre les alertes réelles au binôme
+
+### Détection (21 au 27 décembre)
+- [ ] Règles et décodeurs personnalisés
+- [ ] Matrice de détection MITRE ATT&CK
+- [ ] Tests de bout en bout avec la partie LLM
+
+### Documentation et démo (28 au 31 décembre)
+- [ ] Schéma d'architecture et plan d'adressage
+- [ ] Procédures d'installation
+- [ ] Fiches d'incident des scénarios
+- [ ] Démo complète SOC et LLM
+
+### Points en suspens
+- [ ] Échec du DHCP dans la zone Victimes
+- [ ] Cause du blocage d'accès du binôme (journal de dépannage)
+- [ ] Optionnel : règle ICMP des victimes vers OPNsense
