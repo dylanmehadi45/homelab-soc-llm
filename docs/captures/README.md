@@ -195,3 +195,4 @@
 |---|---|
 | 01-creation-vm-wazuh-recapitulatif.png | VM 110 Wazuh : 4 vCPU, 8 Go, 80 Go avec Discard, vmbr1 sans pare-feu Proxmox, agent QEMU |
 | 02-console-serie-vide-pendant-installation.png | Console xterm.js vide pendant l'installation : l'installateur s'affiche sur la console graphique (noVNC) |
+| 03-installateur-type-installation.png | Installateur Ubuntu de la VM Wazuh : Ubuntu Server standard |
