@@ -98,6 +98,7 @@ docs/
 | Interface | Source | Destination | Service | Rôle |
 |---|---|---|---|---|
 | WAN | 192.168.5.1/32 | This Firewall | TCP 443 | Administration d'OPNsense depuis le PC hôte |
+| WAN | 192.168.5.1/32 | 10.10.10.10/32 | TCP 443 | Dashboard Wazuh depuis le PC hôte |
 | TAILSCALE | 100.64.0.0/10 | 192.168.5.10/32 | TCP 8006 | Accès du binôme à Proxmox |
 | TAILSCALE | 100.64.0.0/10 | SOC net | Tous | Accès du binôme à la zone SOC |
 | SOC | SOC net | Tous | Tous | Règles par défaut d'OPNsense (à restreindre) |

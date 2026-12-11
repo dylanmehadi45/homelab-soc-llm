@@ -207,3 +207,4 @@
 | 12-console-xterm-installation-agent.png | Connexion par xterm.js (Ubuntu 26.04.1, IP 10.10.10.10, / de 76 Go), installation de l'agent QEMU puis lancement de l'assistant Wazuh |
 | 13-assistant-wazuh-demarrage.png | Assistant d'installation Wazuh 4.14.11 : vérification matérielle passée, certificats générés, installation de l'indexer |
 | 14-route-windows-vers-zone-soc.png | Route permanente sur le PC hôte : 10.10.10.0/24 via OPNsense (192.168.5.20) |
+| 15-regle-wan-dashboard-wazuh.png | Règle WAN : PC hôte (192.168.5.1) vers le dashboard Wazuh (10.10.10.10) en HTTPS, journalisée |
