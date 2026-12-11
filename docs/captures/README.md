@@ -212,3 +212,4 @@
 | 17-installation-wazuh-terminee.png | Installation de Wazuh terminée : dashboard démarré sur le port 443 (identifiants masqués) |
 | 18-depot-wazuh-desactive.png | Dépôt Wazuh désactivé : apt update ne contacte plus que les dépôts Ubuntu |
 | 19-verification-depot-commente.png | Vérification : la ligne du dépôt Wazuh commence par #deb (désactivée) |
+| 20-deploiement-agent-ubuntu.png | Assistant de déploiement d'agent : DEB amd64, serveur 10.10.10.10, agent ubuntu-victime |
