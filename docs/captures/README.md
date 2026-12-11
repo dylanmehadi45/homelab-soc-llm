@@ -236,3 +236,4 @@
 | 41-mapping-serveur-binome-llm-readonly.png | Roles mapping côté serveur Wazuh : binome-llm associé au rôle readonly (avant enregistrement) |
 | 42-run-as-true-wazuh-yml.png | wazuh.yml du dashboard : run_as: true actif (les deux autres lignes sont des exemples commentés) |
 | 43-connexion-binome-llm-reussie.png | Connexion au dashboard avec le compte binome-llm : alertes visibles, 1 agent actif |
+| 44-indexer-9200-local-uniquement.png | L'API de l'indexer (port 9200) n'écoute que sur 127.0.0.1 : inaccessible depuis la VM LLM |

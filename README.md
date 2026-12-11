@@ -98,6 +98,7 @@ docs/
 | 11 décembre 2026 | Agent Wazuh 4.14.11 sur ubuntu-victime : enrôlé et connecté au manager après création de la règle VICTIMES vers 10.10.10.10 TCP 1514-1515 (voir docs/depannage/03) | Terminé |
 | 11 décembre 2026 | Premier test de détection : trois échecs sudo sur ubuntu-victime remontés dans Threat Hunting (4 échecs d'authentification, ATT&CK T1110.001 Password Guessing et T1548.003 Sudo and Sudo Caching) | Terminé |
 | 11 décembre 2026 | Compte Wazuh binome-llm en lecture seule (rôle indexer soc_lecture_seule, rôle serveur readonly), connexion testée | Terminé |
+| 11 décembre 2026 | L'API de l'indexer n'écoute que sur 127.0.0.1:9200. Choix à faire avec le binôme pour transmettre les alertes au LLM : intégration Wazuh (proposée) ou ouverture de l'API à la zone SOC | À décider |
 
 ## Règles de pare-feu
 
