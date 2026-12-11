@@ -213,3 +213,4 @@
 | 18-depot-wazuh-desactive.png | Dépôt Wazuh désactivé : apt update ne contacte plus que les dépôts Ubuntu |
 | 19-verification-depot-commente.png | Vérification : la ligne du dépôt Wazuh commence par #deb (désactivée) |
 | 20-deploiement-agent-ubuntu.png | Assistant de déploiement d'agent : DEB amd64, serveur 10.10.10.10, agent ubuntu-victime |
+| 21-installation-agent-ubuntu-victime.png | Agent Wazuh 4.14.11 téléchargé et installé sur ubuntu-victime (10.10.20.10) |
