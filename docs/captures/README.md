@@ -204,3 +204,4 @@
 | 09-installateur-profil-vide.png | Écran du profil avant saisie |
 | 10-installation-en-cours.png | Installation d'Ubuntu en cours sur la VM Wazuh |
 | 11-mise-a-jour-console-serie.png | Système mis à jour, console série serial-getty@ttyS0 activée |
+| 12-console-xterm-installation-agent.png | Connexion par xterm.js (Ubuntu 26.04.1, IP 10.10.10.10, / de 76 Go), installation de l'agent QEMU puis lancement de l'assistant Wazuh |
