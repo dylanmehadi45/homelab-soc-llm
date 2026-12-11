@@ -226,3 +226,4 @@
 | 31-nc-1515-succeeded.png | Après création de la règle : la victime joint 10.10.10.10:1515 (succeeded) |
 | 32-agent-cle-recue-et-connecte.png | Agent ubuntu-victime : « Valid key received » puis « Connected to the server ([10.10.10.10]:1514/tcp) » |
 | 33-dashboard-agent-ubuntu-victime-active.png | Dashboard Wazuh, Endpoints : agent 001 ubuntu-victime, 10.10.20.10, Ubuntu 26.04.1, v4.14.11, Active |
+| 34-test-alerte-sudo-3-echecs.png | Test de détection : trois échecs sudo sur ubuntu-victime (« maximum 3 incorrect authentication attempts ») |
