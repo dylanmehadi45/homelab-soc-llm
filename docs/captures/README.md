@@ -219,3 +219,4 @@
 | 24-journal-agent-modules-demarres.png | Journal de l'agent : modules FIM, logcollector, SCA et syscollector démarrés ; pas de politique SCA CIS pour Ubuntu 26.04 |
 | 25-journal-agentd-demande-cle.png | wazuh-agentd démarré, version détectée (Ubuntu 26.04.1, Wazuh 4.14.11), demande de clé envoyée à 10.10.10.10 |
 | 26-erreur-enrolement-1515.png | Erreur 1208 : l'agent ne joint pas le service d'enrôlement 10.10.10.10:1515 |
+| 27-diagnostic-ports-manager-et-nc.png | Diagnostic : le manager écoute sur 1514 et 1515, mais la victime obtient un délai dépassé vers 1515 (blocage réseau) |
