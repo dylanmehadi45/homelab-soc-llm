@@ -59,6 +59,7 @@ docs/
     04-tailscale/  Accès à distance du binôme via Tailscale
     05-ubuntu-victime/  Victime Linux et ouverture d'Internet pour la zone Victimes
     06-kali/       Machine attaquante Kali Linux
+    07-wazuh/      SIEM Wazuh dans la zone SOC
   checklist.md     Avancement du projet, tâche par tâche
   depannage/       Problèmes rencontrés, cause et correction
   journaux/        Sorties de commandes et d'installations
@@ -89,6 +90,8 @@ docs/
 | 6 décembre 2026 | Ubuntu installé : IP fixe 10.10.20.10, OpenSSH avec mot de passe (volontaire, scénario de bruteforce), système à jour, agent QEMU, console xterm.js | Terminé |
 | 6 décembre 2026 | Règles ATTAQUANT : DNS, accès à la zone Victimes, Internet uniquement | Terminé |
 | 6 décembre 2026 | VM 301 kali-attaquant créée (Kali 2026.3, 2 vCPU, 4 Go, 40 Go, vmbr3), installation à faire | En cours |
+| 11 décembre 2026 | Priorité donnée à Wazuh (jalon du 12 décembre pour la partie LLM) avant Kali et Windows | Décision |
+| 11 décembre 2026 | VM 110 wazuh créée (Ubuntu 26.04.1, 4 vCPU, 8 Go, 80 Go, vmbr1) | Terminé |
 
 ## Règles de pare-feu
 
