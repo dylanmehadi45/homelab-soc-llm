@@ -232,3 +232,4 @@
 | 37-role-soc-lecture-seule-tenant-ro.png | Rôle soc_lecture_seule corrigé : tenant global_tenant en Read only |
 | 38-role-mapped-user-binome-llm.png | Compte binome-llm associé au rôle indexer soc_lecture_seule |
 | 39-mapping-serveur-utilisateur-non-valide.png | Roles mapping côté serveur Wazuh : binome-llm saisi mais non sélectionné (champ souligné en rouge) |
+| 40-mapping-serveur-liste-sans-binome.png | Liste des utilisateurs internes proposée par le mapping serveur : binome-llm absent |
