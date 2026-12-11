@@ -218,3 +218,4 @@
 | 23-agent-ubuntu-active-running.png | Service wazuh-agent actif (active (running)) sur ubuntu-victime |
 | 24-journal-agent-modules-demarres.png | Journal de l'agent : modules FIM, logcollector, SCA et syscollector démarrés ; pas de politique SCA CIS pour Ubuntu 26.04 |
 | 25-journal-agentd-demande-cle.png | wazuh-agentd démarré, version détectée (Ubuntu 26.04.1, Wazuh 4.14.11), demande de clé envoyée à 10.10.10.10 |
+| 26-erreur-enrolement-1515.png | Erreur 1208 : l'agent ne joint pas le service d'enrôlement 10.10.10.10:1515 |
