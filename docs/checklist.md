@@ -62,6 +62,7 @@ Mise à jour : 11 décembre 2026
 - [ ] Compte Wazuh pour le binôme et accès aux alertes pour son script
 - [x] Règle VICTIMES vers Wazuh : TCP 1514 et 1515 vers 10.10.10.10, journalisée (recréée le 11 déc., testée avec nc)
 - [x] Agent Wazuh sur ubuntu-victime (connecté le 11 déc.)
+- [x] Test de détection : échecs sudo visibles dans Threat Hunting avec mapping ATT&CK
 - [ ] Journaux d'OPNsense envoyés à Wazuh (syslog)
 - [ ] Restreindre les règles par défaut de la zone SOC
 
