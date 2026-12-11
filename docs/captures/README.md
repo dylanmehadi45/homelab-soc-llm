@@ -222,3 +222,4 @@
 | 27-diagnostic-ports-manager-et-nc.png | Diagnostic : le manager écoute sur 1514 et 1515, mais la victime obtient un délai dépassé vers 1515 (blocage réseau) |
 | 28-nc-1515-timeout-depuis-victime.png | Nouveau test nc vers 10.10.10.10:1515 depuis la victime : délai dépassé |
 | 29-regles-opnsense-regle-agents-absente.png | Liste des règles OPNsense : aucune règle VICTIMES vers 10.10.10.10 TCP 1514-1515 (cause du blocage) |
+| 30-creation-regle-agents-port-mal-saisi.png | Formulaire de la règle « Agents des victimes vers Wazuh » : champ port saisi en texte libre et description vide, corrigés avant Save |
