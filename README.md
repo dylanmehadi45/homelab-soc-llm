@@ -12,7 +12,7 @@ Période : du 3 au 31 décembre 2026.
 | Élément | Valeur |
 |---|---|
 | Machine hôte | AMD Ryzen 5 7500F (6 cœurs, 12 threads), 32 Go de RAM, SSD NVMe |
-| Hyperviseur hôte | VMware Workstation Pro 26H1 (Windows 11) |
+| Hyperviseur hôte | VMware Workstation Pro 26H1 (Windows 11), route permanente 10.10.10.0/24 via 192.168.5.20 pour joindre la zone SOC |
 | Proxmox VE | 9.3.1 (ISO 9.3-1), dans une VM VMware avec virtualisation imbriquée |
 | VM Proxmox | 8 vCPU, 20 Go de RAM, disque de 250 Go, réseau NAT |
 | Adresse de Proxmox | 192.168.5.10/24, passerelle et DNS 192.168.5.2 (NAT VMware VMnet8), route 100.64.0.0/10 via 192.168.5.20 pour les réponses aux clients Tailscale |
