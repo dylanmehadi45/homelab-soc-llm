@@ -95,6 +95,7 @@ docs/
 | 11 décembre 2026 | Ubuntu installé sur la VM Wazuh : IP 10.10.10.10, OpenSSH, à jour, agent QEMU, console xterm.js | Terminé |
 | 11 décembre 2026 | Wazuh 4.14.11 all-in-one installé (indexer, manager, Filebeat, dashboard sur le port 443) en 11 minutes | Terminé |
 | 11 décembre 2026 | Accès au dashboard depuis le PC hôte : route Windows et règle WAN | Terminé |
+| 11 décembre 2026 | Agent Wazuh 4.14.11 sur ubuntu-victime : enrôlé et connecté au manager après création de la règle VICTIMES vers 10.10.10.10 TCP 1514-1515 (voir docs/depannage/03) | Terminé |
 
 ## Règles de pare-feu
 

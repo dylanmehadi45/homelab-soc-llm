@@ -224,3 +224,4 @@
 | 29-regles-opnsense-regle-agents-absente.png | Liste des règles OPNsense : aucune règle VICTIMES vers 10.10.10.10 TCP 1514-1515 (cause du blocage) |
 | 30-creation-regle-agents-port-mal-saisi.png | Formulaire de la règle « Agents des victimes vers Wazuh » : champ port saisi en texte libre et description vide, corrigés avant Save |
 | 31-nc-1515-succeeded.png | Après création de la règle : la victime joint 10.10.10.10:1515 (succeeded) |
+| 32-agent-cle-recue-et-connecte.png | Agent ubuntu-victime : « Valid key received » puis « Connected to the server ([10.10.10.10]:1514/tcp) » |

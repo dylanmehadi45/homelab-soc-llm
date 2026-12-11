@@ -42,5 +42,10 @@ Créer la règle sur l'interface VICTIMES : Pass, IPv4, TCP, source VICTIMES net
 | Test | Résultat |
 |---|---|
 | `nc -zv -w 5 10.10.10.10 1515` depuis la victime | Connection succeeded (capture 07-wazuh/31) |
+| Journal de l'agent après redémarrage | 20:05:00 Valid key received ; 20:05:11 Using AES ; Connected to the server ([10.10.10.10]:1514/tcp) (capture 07-wazuh/32) |
 
-À compléter : redémarrage de l'agent, clé reçue, agent Active dans le dashboard.
+Résolu le 11 décembre 2026 à 20:05. Reste à confirmer l'état Active dans le dashboard.
+
+## Leçon retenue
+
+Après la création d'une règle, toujours relire la liste des règles et tester le flux (nc) avant de chercher la panne ailleurs. Un délai dépassé signale un filtrage réseau ; un refus de connexion signale un service qui n'écoute pas.
