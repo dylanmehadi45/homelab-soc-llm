@@ -44,7 +44,7 @@ Créer la règle sur l'interface VICTIMES : Pass, IPv4, TCP, source VICTIMES net
 | `nc -zv -w 5 10.10.10.10 1515` depuis la victime | Connection succeeded (capture 07-wazuh/31) |
 | Journal de l'agent après redémarrage | 20:05:00 Valid key received ; 20:05:11 Using AES ; Connected to the server ([10.10.10.10]:1514/tcp) (capture 07-wazuh/32) |
 
-Résolu le 11 décembre 2026 à 20:05. Reste à confirmer l'état Active dans le dashboard.
+Résolu le 11 décembre 2026 à 20:05. Le dashboard affiche l'agent 001 ubuntu-victime à l'état Active (capture 07-wazuh/33).
 
 ## Leçon retenue
 

@@ -225,3 +225,4 @@
 | 30-creation-regle-agents-port-mal-saisi.png | Formulaire de la règle « Agents des victimes vers Wazuh » : champ port saisi en texte libre et description vide, corrigés avant Save |
 | 31-nc-1515-succeeded.png | Après création de la règle : la victime joint 10.10.10.10:1515 (succeeded) |
 | 32-agent-cle-recue-et-connecte.png | Agent ubuntu-victime : « Valid key received » puis « Connected to the server ([10.10.10.10]:1514/tcp) » |
+| 33-dashboard-agent-ubuntu-victime-active.png | Dashboard Wazuh, Endpoints : agent 001 ubuntu-victime, 10.10.20.10, Ubuntu 26.04.1, v4.14.11, Active |
