@@ -215,3 +215,4 @@
 | 20-deploiement-agent-ubuntu.png | Assistant de déploiement d'agent : DEB amd64, serveur 10.10.10.10, agent ubuntu-victime |
 | 21-installation-agent-ubuntu-victime.png | Agent Wazuh 4.14.11 téléchargé et installé sur ubuntu-victime (10.10.20.10) |
 | 22-demarrage-agent-ubuntu-victime.png | Service wazuh-agent activé et démarré sur ubuntu-victime |
+| 23-agent-ubuntu-active-running.png | Service wazuh-agent actif (active (running)) sur ubuntu-victime |
