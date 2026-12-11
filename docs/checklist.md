@@ -1,6 +1,6 @@
 # Checklist du projet
 
-Mise à jour : 6 décembre 2026, 22 h 30
+Mise à jour : 11 décembre 2026
 
 ## Cadrage et organisation (3 décembre)
 
@@ -62,7 +62,12 @@ Mise à jour : 6 décembre 2026, 22 h 30
 - [ ] VM 301 : Discard sur le disque (à vérifier)
 - [ ] Installer Kali (Graphical install, IP fixe 10.10.30.10, passerelle et DNS 10.10.30.1), puis snapshot
 - [ ] Retirer l'ISO de la VM 301 après l'installation
-- [ ] Wazuh all-in-one dans la zone SOC (butoir 12 décembre, jalon critique pour la partie LLM)
+- [x] VM 110 Wazuh : Ubuntu 26.04.1, 10.10.10.10, 4 vCPU, 8 Go, 80 Go
+- [x] Wazuh 4.14.11 all-in-one installé (11 décembre, jalon du 12 décembre tenu)
+- [ ] Connexion au dashboard https://10.10.10.10 depuis le PC hôte
+- [ ] Désactiver le dépôt Wazuh pour éviter les mises à jour accidentelles
+- [ ] Snapshot de la VM 110 après installation
+- [ ] Changer le mot de passe admin du dashboard (affiché en partie lors de l'installation)
 - [ ] Agents Wazuh sur les victimes, journaux d'OPNsense vers Wazuh
 - [ ] Scénarios d'attaque et règles de détection (13 au 27 décembre)
 - [ ] Partie LLM : VM dédiée dans la zone SOC (binôme)

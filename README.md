@@ -22,7 +22,7 @@ Période : du 3 au 31 décembre 2026.
 | Bridge | Zone | Sous-réseau | Rôle |
 |---|---|---|---|
 | vmbr0 | Administration et WAN | 192.168.5.0/24 | Accès à Proxmox, WAN d'OPNsense |
-| vmbr1 | SOC | 10.10.10.0/24 | Wazuh, LLM |
+| vmbr1 | SOC | 10.10.10.0/24 | Wazuh (10.10.10.10), LLM |
 | vmbr2 | Victimes | 10.10.20.0/24 | Ubuntu Server (10.10.20.10), Windows |
 | vmbr3 | Attaquant | 10.10.30.0/24 | Kali Linux (10.10.30.10 prévu) |
 
@@ -92,6 +92,9 @@ docs/
 | 6 décembre 2026 | VM 301 kali-attaquant créée (Kali 2026.3, 2 vCPU, 4 Go, 40 Go, vmbr3), installation à faire | En cours |
 | 11 décembre 2026 | Priorité donnée à Wazuh (jalon du 12 décembre pour la partie LLM) avant Kali et Windows | Décision |
 | 11 décembre 2026 | VM 110 wazuh créée (Ubuntu 26.04.1, 4 vCPU, 8 Go, 80 Go, vmbr1) | Terminé |
+| 11 décembre 2026 | Ubuntu installé sur la VM Wazuh : IP 10.10.10.10, OpenSSH, à jour, agent QEMU, console xterm.js | Terminé |
+| 11 décembre 2026 | Wazuh 4.14.11 all-in-one installé (indexer, manager, Filebeat, dashboard sur le port 443) en 11 minutes | Terminé |
+| 11 décembre 2026 | Accès au dashboard depuis le PC hôte : route Windows et règle WAN | Terminé |
 
 ## Règles de pare-feu
 
