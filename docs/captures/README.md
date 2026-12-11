@@ -201,3 +201,4 @@
 | 06-installateur-miroir-ok.png | Test du miroir réussi depuis la zone SOC (« This mirror location passed tests ») |
 | 07-installateur-stockage.png | Stockage : disque entier de 80 Go en LVM, sans chiffrement |
 | 08-installateur-stockage-final.png | Stockage final : / de 78 Go en LVM, /boot de 2 Go |
+| 09-installateur-profil-vide.png | Écran du profil avant saisie |
