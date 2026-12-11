@@ -116,6 +116,7 @@ Toutes les règles ajoutées sont journalisées.
 | 5 décembre 2026 | Proxmox VE dans une VM VMware Workstation (virtualisation imbriquée) | Ne pas effacer le disque du PC hôte, qui n'a qu'un seul disque |
 | 5 décembre 2026 | OPNsense comme pare-feu central entre les zones | Segmentation et journalisation de tous les flux entre zones |
 | 5 décembre 2026 | Accès du binôme par Tailscale installé sur OPNsense | Aucun port ouvert sur la box, trafic du binôme filtré et journalisé par le pare-feu |
+| 11 décembre 2026 | Wazuh 4.14 (version stable) plutôt que Wazuh 5.0 (Release Candidate) | Version stable et documentée ; format d'alertes connu pour le script du binôme ; Wazuh 5.0 cité comme évolution |
 | 5 décembre 2026 | Proposition (à valider avec le binôme) : le LLM tourne sur une VM dédiée dans la zone SOC | Isolation du LLM, ressources réservées, gestion par le binôme dans son pool |
 
 ## Comptes et droits Proxmox
