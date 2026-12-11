@@ -57,7 +57,7 @@ Mise à jour : 11 décembre 2026
 - [x] Mot de passe admin changé avec wazuh-passwords-tool.sh (compte réservé, non modifiable depuis l'interface)
 - [ ] Choisir un mot de passe admin plus robuste (le premier choisi est trop courant)
 - [ ] Connexion au dashboard https://10.10.10.10 depuis le PC hôte
-- [ ] Désactiver le dépôt Wazuh pour éviter les mises à jour accidentelles
+- [x] Dépôt Wazuh désactivé (mises à jour accidentelles évitées)
 - [ ] Snapshot de la VM 110 après installation
 - [ ] Compte Wazuh pour le binôme et accès aux alertes pour son script
 - [ ] Règle VICTIMES vers Wazuh : TCP 1514 et 1515 vers 10.10.10.10
