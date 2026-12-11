@@ -59,7 +59,8 @@ Mise à jour : 11 décembre 2026
 - [ ] Connexion au dashboard https://10.10.10.10 depuis le PC hôte
 - [x] Dépôt Wazuh désactivé (mises à jour accidentelles évitées)
 - [x] Snapshot wazuh_installe de la VM 110
-- [ ] Compte Wazuh pour le binôme et accès aux alertes pour son script
+- [x] Compte Wazuh binome-llm en lecture seule, connexion au dashboard testée
+- [ ] Accès du script du binôme aux alertes (API de l'indexer ou intégration Wazuh)
 - [x] Règle VICTIMES vers Wazuh : TCP 1514 et 1515 vers 10.10.10.10, journalisée (recréée le 11 déc., testée avec nc)
 - [x] Agent Wazuh sur ubuntu-victime (connecté le 11 déc.)
 - [x] Test de détection : échecs sudo visibles dans Threat Hunting avec mapping ATT&CK
