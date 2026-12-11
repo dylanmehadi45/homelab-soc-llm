@@ -29,6 +29,14 @@ L'agent démarre correctement (FIM, logcollector, syscollector actifs), mais n'o
 
 Le manager écoute bien. Le délai dépassé (et non un refus de connexion) indique que les paquets sont bloqués en chemin : la cause est dans le pare-feu OPNsense, sur la règle VICTIMES vers 10.10.10.10.
 
-## Analyse en cours
+## Cause
 
-Vérifier la règle « Agents des victimes vers Wazuh » (interface, destination, plage de ports, application) et le journal du pare-feu en direct.
+La liste des règles OPNsense (capture 07-wazuh/29) ne contient aucune règle VICTIMES vers 10.10.10.10 TCP 1514-1515 : la règle n'avait pas été enregistrée. Les règles VICTIMES existantes ne laissent passer que le DNS vers OPNsense et Internet (! RFC1918), donc le trafic vers la zone SOC tombe sur le blocage par défaut.
+
+## Correction
+
+Créer la règle sur l'interface VICTIMES : Pass, IPv4, TCP, source VICTIMES net, destination 10.10.10.10/32, ports 1514 à 1515, journalisée, description « Agents des victimes vers Wazuh », puis Save et Apply.
+
+## Vérification
+
+À compléter après la correction : `nc -zv -w 5 10.10.10.10 1515` depuis la victime, redémarrage de l'agent, agent Active dans le dashboard.

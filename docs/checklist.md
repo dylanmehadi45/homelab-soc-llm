@@ -60,7 +60,7 @@ Mise à jour : 11 décembre 2026
 - [x] Dépôt Wazuh désactivé (mises à jour accidentelles évitées)
 - [x] Snapshot wazuh_installe de la VM 110
 - [ ] Compte Wazuh pour le binôme et accès aux alertes pour son script
-- [x] Règle VICTIMES vers Wazuh : TCP 1514 et 1515 vers 10.10.10.10, journalisée
+- [ ] Règle VICTIMES vers Wazuh : TCP 1514 et 1515 vers 10.10.10.10, journalisée (absente de la liste le 11 déc., à recréer)
 - [ ] Agent Wazuh sur ubuntu-victime
 - [ ] Journaux d'OPNsense envoyés à Wazuh (syslog)
 - [ ] Restreindre les règles par défaut de la zone SOC
