@@ -233,3 +233,4 @@
 | 38-role-mapped-user-binome-llm.png | Compte binome-llm associé au rôle indexer soc_lecture_seule |
 | 39-mapping-serveur-utilisateur-non-valide.png | Roles mapping côté serveur Wazuh : binome-llm saisi mais non sélectionné (champ souligné en rouge) |
 | 40-mapping-serveur-liste-sans-binome.png | Liste des utilisateurs internes proposée par le mapping serveur : binome-llm absent |
+| 41-mapping-serveur-binome-llm-readonly.png | Roles mapping côté serveur Wazuh : binome-llm associé au rôle readonly (avant enregistrement) |
