@@ -58,9 +58,9 @@ Mise à jour : 11 décembre 2026
 - [ ] Choisir un mot de passe admin plus robuste (le premier choisi est trop courant)
 - [ ] Connexion au dashboard https://10.10.10.10 depuis le PC hôte
 - [x] Dépôt Wazuh désactivé (mises à jour accidentelles évitées)
-- [ ] Snapshot de la VM 110 après installation
+- [x] Snapshot wazuh_installe de la VM 110
 - [ ] Compte Wazuh pour le binôme et accès aux alertes pour son script
-- [ ] Règle VICTIMES vers Wazuh : TCP 1514 et 1515 vers 10.10.10.10
+- [x] Règle VICTIMES vers Wazuh : TCP 1514 et 1515 vers 10.10.10.10, journalisée
 - [ ] Agent Wazuh sur ubuntu-victime
 - [ ] Journaux d'OPNsense envoyés à Wazuh (syslog)
 - [ ] Restreindre les règles par défaut de la zone SOC

@@ -106,6 +106,7 @@ docs/
 | TAILSCALE | 100.64.0.0/10 | SOC net | Tous | Accès du binôme à la zone SOC |
 | SOC | SOC net | Tous | Tous | Règles par défaut d'OPNsense (à restreindre) |
 | VICTIMES | VICTIMES net | This Firewall | TCP/UDP 53 | DNS des victimes vers OPNsense |
+| VICTIMES | VICTIMES net | 10.10.10.10/32 | TCP 1514-1515 | Agents Wazuh des victimes vers le manager |
 | VICTIMES | VICTIMES net | Tout sauf l'alias RFC1918 | Tous | Accès à Internet uniquement, pas aux autres zones ni au réseau domestique |
 | ATTAQUANT | ATTAQUANT net | This Firewall | TCP/UDP 53 | DNS de l'attaquant vers OPNsense |
 | ATTAQUANT | ATTAQUANT net | VICTIMES net | Tous | Attaques vers la zone Victimes |
