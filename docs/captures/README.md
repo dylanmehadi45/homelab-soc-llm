@@ -234,3 +234,4 @@
 | 39-mapping-serveur-utilisateur-non-valide.png | Roles mapping côté serveur Wazuh : binome-llm saisi mais non sélectionné (champ souligné en rouge) |
 | 40-mapping-serveur-liste-sans-binome.png | Liste des utilisateurs internes proposée par le mapping serveur : binome-llm absent |
 | 41-mapping-serveur-binome-llm-readonly.png | Roles mapping côté serveur Wazuh : binome-llm associé au rôle readonly (avant enregistrement) |
+| 42-run-as-true-wazuh-yml.png | wazuh.yml du dashboard : run_as: true actif (les deux autres lignes sont des exemples commentés) |
