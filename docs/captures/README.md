@@ -199,3 +199,4 @@
 | 04-installateur-ipv4-manuel.png | IP fixe 10.10.10.10/24 (le DHCP de la zone SOC avait attribué 10.10.10.166) |
 | 05-installateur-reseau-statique.png | ens18 configurée en statique 10.10.10.10/24 |
 | 06-installateur-miroir-ok.png | Test du miroir réussi depuis la zone SOC (« This mirror location passed tests ») |
+| 07-installateur-stockage.png | Stockage : disque entier de 80 Go en LVM, sans chiffrement |
