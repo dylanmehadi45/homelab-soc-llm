@@ -202,3 +202,4 @@
 | 07-installateur-stockage.png | Stockage : disque entier de 80 Go en LVM, sans chiffrement |
 | 08-installateur-stockage-final.png | Stockage final : / de 78 Go en LVM, /boot de 2 Go |
 | 09-installateur-profil-vide.png | Écran du profil avant saisie |
+| 10-installation-en-cours.png | Installation d'Ubuntu en cours sur la VM Wazuh |
