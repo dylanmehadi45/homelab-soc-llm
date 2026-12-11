@@ -33,7 +33,8 @@ Mise à jour : 11 décembre 2026
 - [x] Accès d'administration HTTPS limité au PC hôte (192.168.5.1), journalisé
 - [ ] Snapshot Proxmox opnsense_base (à vérifier)
 - [ ] Restreindre les règles par défaut de la zone SOC (après Wazuh)
-- [ ] Règles entre zones : agents des victimes vers Wazuh, attaquant bloqué vers le SOC (après création des VM)
+- [x] Règle agents des victimes vers Wazuh (TCP 1514-1515)
+- [ ] Vérifier que l'attaquant est bloqué vers le SOC (test depuis Kali)
 
 ## Accès à distance (5 décembre)
 
@@ -56,7 +57,7 @@ Mise à jour : 11 décembre 2026
 - [x] Route Windows et règle WAN pour accéder au dashboard depuis le PC hôte
 - [x] Mot de passe admin changé avec wazuh-passwords-tool.sh (compte réservé, non modifiable depuis l'interface)
 - [ ] Choisir un mot de passe admin plus robuste (le premier choisi est trop courant)
-- [ ] Connexion au dashboard https://10.10.10.10 depuis le PC hôte
+- [x] Connexion au dashboard https://10.10.10.10 depuis le PC hôte (en navigation privée, cookie de l'ancienne session à supprimer)
 - [x] Dépôt Wazuh désactivé (mises à jour accidentelles évitées)
 - [x] Snapshot wazuh_installe de la VM 110
 - [x] Compte Wazuh binome-llm en lecture seule, connexion au dashboard testée
@@ -91,6 +92,7 @@ Mise à jour : 11 décembre 2026
 - [ ] Démo complète SOC et LLM
 
 ### Points en suspens
+- [ ] Budget mémoire : 20 Go alloués à Proxmox, déjà 16 Go prévus (OPNsense 2, Wazuh 8, Ubuntu 2, Kali 4) ; Windows (4) et la VM LLM ne tiendront pas tous en même temps
 - [ ] SCA : pas de politique CIS pour Ubuntu 26.04 dans Wazuh 4.14 (la politique 22.04 est ignorée), à mentionner dans le rapport comme limite
 - [ ] Échec du DHCP dans la zone Victimes
 - [ ] Cause du blocage d'accès du binôme (journal de dépannage)
