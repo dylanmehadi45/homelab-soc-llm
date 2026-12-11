@@ -89,6 +89,7 @@ Mise à jour : 11 décembre 2026
 - [ ] Démo complète SOC et LLM
 
 ### Points en suspens
+- [ ] SCA : pas de politique CIS pour Ubuntu 26.04 dans Wazuh 4.14 (la politique 22.04 est ignorée), à mentionner dans le rapport comme limite
 - [ ] Échec du DHCP dans la zone Victimes
 - [ ] Cause du blocage d'accès du binôme (journal de dépannage)
 - [ ] Optionnel : règle ICMP des victimes vers OPNsense
