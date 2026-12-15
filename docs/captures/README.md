@@ -287,6 +287,7 @@
 | 57-regle-100101-hors-groupe.png | Règle 100101 collée après la balise </group> : hors de tout groupe, à corriger avant redémarrage |
 | 58-regle-100101-corrigee.png | Règle 100101 replacée dans le groupe local,opnsense (</group> en fin de fichier) |
 | 59-manager-redemarre-regles-100100-100101.png | wazuh-manager redémarré avec les règles 100100 et 100101 : active (running) |
+| 60-regle-100102-ajoutee.png | Règle 100102 ajoutée sous la 100101, dans le groupe |
 
 ## 08-scenarios
 
