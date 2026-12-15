@@ -289,4 +289,5 @@
 
 | Fichier | Contenu |
 |---|---|
-| 01-hydra-erreur-syntaxe-url.png | Scénario 2 : liste de 50 mots de passe prête ; hydra refuse la syntaxe ssh://10.10.20.10 (Unknown service) |
+| 01-hydra-erreur-syntaxe-url.png | Scénario 2 : liste de 50 mots de passe prête ; hydra en erreur (Unknown service) : option -P oubliée devant mdp.txt |
+| 02-hydra-option-P-manquante.png | Nouvelles erreurs hydra : sans -P, mdp.txt est pris pour la cible et l'IP pour le service |
