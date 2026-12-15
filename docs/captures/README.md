@@ -170,6 +170,7 @@
 | 35-console-xterm-hostnamectl.png | Console xterm.js avec copier-coller : ubuntu-victime, Ubuntu 26.04.1 LTS, noyau 7.0.0-44, virtualisation KVM |
 | 36-snapshot-base-propre.png | Snapshot base_propre de la VM 201, avec l'état de la mémoire |
 | 37-redemarrage-apres-incident-disque.png | ubuntu-victime redémarrée après l'incident disque du 15 décembre : invite de connexion sur la console série |
+| 38-ejection-iso-vm-201.png | Éjection de l'ISO Ubuntu sur la VM 201 (disque 30 Go, vmbr2) : Do not use any media |
 
 ## 06-kali : machine attaquante (6 décembre 2026)
 
