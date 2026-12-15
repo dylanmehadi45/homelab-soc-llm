@@ -80,7 +80,7 @@ Mise à jour : 15 décembre 2026
 
 ### Scénarios d'attaque (13 au 20 décembre)
 - [x] Reconnaissance réseau depuis Kali (15 déc., docs/scenarios/01-reconnaissance-reseau.md)
-- [ ] Bruteforce SSH sur ubuntu-victime
+- [x] Bruteforce SSH sur ubuntu-victime (15 déc., docs/scenarios/02-bruteforce-ssh.md)
 - [ ] Élévation de privilèges
 - [ ] Persistance (Atomic Red Team)
 - [ ] Mouvement latéral simple
@@ -88,6 +88,7 @@ Mise à jour : 15 décembre 2026
 
 ### Détection (21 au 27 décembre)
 - [x] Règle 100100 : scan depuis la zone Attaquant (T1046)
+- [x] Règles 100101 et 100102 : compromission SSH depuis la zone Attaquant (T1110.001, T1078, T1021.004)
 - [ ] Autres règles et décodeurs personnalisés
 - [ ] Matrice de détection MITRE ATT&CK
 - [ ] Tests de bout en bout avec la partie LLM

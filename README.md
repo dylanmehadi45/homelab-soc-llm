@@ -101,6 +101,7 @@ docs/
 | 11 décembre 2026 | L'API de l'indexer n'écoute que sur 127.0.0.1:9200. Choix à faire avec le binôme pour transmettre les alertes au LLM : intégration Wazuh (proposée) ou ouverture de l'API à la zone SOC | À décider |
 | 15 décembre 2026 | Installation de Kali interrompue par la saturation du disque du PC hôte (voir docs/depannage/04), puis refaite en Graphical install : Kali 2026.3, Xfce, 10.10.30.10, utilisateur attaquant, nom de machine kali-attaquante | Terminé |
 | 15 décembre 2026 | Syslog OPNsense vers Wazuh ; scénario 1 (scan nmap depuis Kali) détecté ; faux positifs de la règle 87702 analysés ; règle personnalisée 100100 (T1046) | Terminé |
+| 15 décembre 2026 | Scénario 2 : bruteforce SSH réussi (mot de passe faible volontaire) ; succès journalisé avant les échecs ; règles 100101 et 100102 (niveau 13) | Terminé |
 
 ## Règles de pare-feu
 
