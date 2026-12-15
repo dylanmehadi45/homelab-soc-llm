@@ -23,7 +23,7 @@ Un blocage isolé (un test nc) ne produit donc volontairement aucune alerte. Seu
 
 ## Vérifications
 
-- wazuh-logtest sur une ligne réelle : décodeur pf, srcip 10.10.30.10, règle 87701 (à compléter).
+- wazuh-logtest sur une ligne réelle (capture 07-wazuh/50) : décodeur pf, action block, srcip 10.10.30.10, dstip 10.10.10.10, dstport 443, protocole tcp, règle 87701 niveau 5. Le décodage fonctionne.
 - Scan nmap depuis Kali vers 10.10.10.10 : alerte 87702 attendue (à compléter).
 
 ## Pour la suite
