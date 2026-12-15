@@ -202,6 +202,7 @@
 | 26-confirmation-ecriture-disque.png | Confirmation de l'écriture des partitions sur sda (défaut Non, répondre 1 : Oui) |
 | 27-selection-logiciels-defaut.png | Sélection des logiciels par défaut : Xfce, top10, outils par défaut (1 2 5 6 7) |
 | 28-boot-disque-bloque-apres-echec-install.png | Après l'échec de l'installation (disque du PC hôte plein) : la VM reste bloquée sur « Booting from Hard Disk... », aucun chargeur d'amorçage installé |
+| 29-hardware-vm-301-autres-vm-arretees.png | Matériel de la VM 301 (ISO Kali 2026.3 en ide2, disque 40 Go discard, vmbr3) ; seule la VM 301 est démarrée, les VM 100, 110 et 201 sont arrêtées |
 
 ## 07-wazuh : SIEM de la zone SOC (11 décembre 2026)
 
