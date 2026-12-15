@@ -328,3 +328,4 @@
 | 02-onglet-os-windows-virtio.png | Onglet OS corrigé : Microsoft Windows 11/2022/2025, lecteur supplémentaire virtio-win-0.1.302.iso |
 | 03-onglet-system-par-defaut.png | Onglet System non prérempli : i440fx, SeaBIOS, TPM décoché (à passer en q35, OVMF, EFI et TPM v2.0) |
 | 04-onglet-disks-par-defaut.png | Onglet Disks par défaut : 32 Go, Discard décoché (à passer en 64 Go, Discard et SSD emulation) |
+| 05-onglet-confirm.png | Récapitulatif : OVMF, EFI avec clés préenregistrées, q35, 2 cœurs, 4096 Mo, ISO Windows 11 Enterprise 26H2 en ide2, VirtIO 0.1.302 en ide0, virtio sur vmbr2, ostype win11 |
