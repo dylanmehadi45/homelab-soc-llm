@@ -103,6 +103,7 @@ docs/
 | 15 décembre 2026 | Syslog OPNsense vers Wazuh ; scénario 1 (scan nmap depuis Kali) détecté ; faux positifs de la règle 87702 analysés ; règle personnalisée 100100 (T1046) | Terminé |
 | 15 décembre 2026 | Scénario 2 : bruteforce SSH réussi (mot de passe faible volontaire) ; succès journalisé avant les échecs ; règles 100101 et 100102 (niveau 13) | Terminé |
 | 15 décembre 2026 | Scénario 3 : élévation de privilèges par sudo find -exec (compte stagiaire) ; règle 100103 (niveau 12) testée avec wazuh-logtest | Terminé |
+| 15 décembre 2026 | Snapshots regles_100100_100103 et apres_scenario3 ; VM Proxmox passée à 24 Go de RAM dans VMware en vue de la VM Windows | Terminé |
 
 ## Règles de pare-feu
 

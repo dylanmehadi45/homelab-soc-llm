@@ -90,6 +90,7 @@ Mise à jour : 15 décembre 2026
 - [x] Règle 100100 : scan depuis la zone Attaquant (T1046)
 - [x] Règles 100101 et 100102 : compromission SSH depuis la zone Attaquant (T1110.001, T1078, T1021.004)
 - [x] Règle 100103 : élévation de privilèges par sudo find -exec (T1548.003, T1059.004)
+- [x] Snapshots regles_100100_100103 (VM 110) et apres_scenario3 (VM 201)
 - [ ] Autres règles et décodeurs personnalisés
 - [ ] Matrice de détection MITRE ATT&CK
 - [ ] Tests de bout en bout avec la partie LLM
@@ -102,7 +103,7 @@ Mise à jour : 15 décembre 2026
 
 ### Points en suspens
 - [ ] Espace disque du PC hôte : garder au moins 50 Go libres sur C: (incident du 15 déc., voir docs/depannage/04) ; 108 Go libres le 15 déc. au soir après nettoyage
-- [ ] Budget mémoire : 20 Go alloués à Proxmox, déjà 16 Go prévus (OPNsense 2, Wazuh 8, Ubuntu 2, Kali 4) ; Windows (4) et la VM LLM ne tiendront pas tous en même temps
+- [x] Budget mémoire : VM Proxmox passée de 20 à 24 Go le 15 déc. (OPNsense 2, Wazuh 8, Ubuntu 2, Kali 4, Windows 4 prévus ; la VM LLM imposera de ne pas tout allumer en même temps)
 - [ ] SCA : pas de politique CIS pour Ubuntu 26.04 dans Wazuh 4.14 (la politique 22.04 est ignorée), à mentionner dans le rapport comme limite
 - [ ] Échec du DHCP dans les zones Victimes et Attaquant (fonctionne dans la zone SOC) : vérifier les interfaces activées dans le service DHCP d'OPNsense ; contourné par des IP fixes
 - [ ] Cause du blocage d'accès du binôme (journal de dépannage)
