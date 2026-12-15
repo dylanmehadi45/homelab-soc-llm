@@ -308,3 +308,4 @@
 | 13-preparation-stagiaire-sudoers-find.png | Scénario 3, préparation : compte stagiaire créé, erreur de configuration « stagiaire ALL=(root) NOPASSWD: /usr/bin/find » dans /etc/sudoers.d/stagiaire, visudo -c : parsed OK |
 | 14-ssh-stagiaire-depuis-kali.png | Scénario 3 : connexion SSH de Kali sur ubuntu-victime avec le compte stagiaire |
 | 15-id-et-sudo-l-stagiaire.png | Reconnaissance des droits : stagiaire (uid 1001, sans groupe sudo) peut lancer /usr/bin/find en root sans mot de passe |
+| 16-find-sans-exec.png | Première tentative sans l'option -exec : find ne lance rien, pas de shell root |
