@@ -38,6 +38,7 @@
 | 18-proxmox-depot-no-subscription-ajoute.png | Dépôt pve-no-subscription ajouté : configuration finale des dépôts |
 | 19-proxmox-mise-a-jour-terminee.png | Mise à jour terminée, nouveau noyau 7.0.14-32 installé |
 | 20-proxmox-mise-a-jour-console.png | Console de mise à jour : redémarrage demandé pour activer le noyau |
+| 21-free-h-24-go.png | Après passage de la VM à 24 Go : free -h dans Proxmox, 23 Gi au total, 1,8 Gi utilisés (VM du lab pas encore relancées) |
 
 ## 02-reseau : bridges et segmentation (5 décembre 2026)
 
