@@ -193,6 +193,7 @@
 | 17-installateur-texte-liste-langues-31-75.png | Installateur Kali en mode texte (console xterm.js) : langues 31 à 75, French en 24 hors écran |
 | 18-dhcp-echoue-zone-attaquant.png | Installateur Kali : clavier 30 (français), interface ens18 détectée, échec de la configuration DHCP dans la zone Attaquant |
 | 19-config-manuelle-ip-10-10-30-10.png | Configuration réseau manuelle (choix 3) : adresse 10.10.30.10/24, passerelle proposée 10.10.30.1 |
+| 20-passerelle-dns-hostname.png | Passerelle et DNS 10.10.30.1, demande du nom de machine (recadrée) |
 
 ## 07-wazuh : SIEM de la zone SOC (11 décembre 2026)
 
