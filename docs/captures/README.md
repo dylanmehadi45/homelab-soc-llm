@@ -198,6 +198,7 @@
 | 22-mot-de-passe-et-demarrage-partitionnement.png | Mot de passe saisi (masqué), horloge, démarrage de l'outil de partitionnement (recadrée) |
 | 23-partitionnement-disque-entier-sda.png | Partitionnement assisté sur un disque entier, disque sda 42,9 Go QEMU HARDDISK (recadrée, conversation tierce retirée) |
 | 24-schema-une-seule-partition.png | Schéma de partitionnement : tout dans une seule partition (choix 1) |
+| 25-table-partitions-ext4-swap.png | Table des partitions proposée : / en ext4 (40,7 Go) et swap (2,2 Go) |
 
 ## 07-wazuh : SIEM de la zone SOC (11 décembre 2026)
 
