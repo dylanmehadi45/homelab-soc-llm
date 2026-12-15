@@ -94,6 +94,7 @@ Mise à jour : 15 décembre 2026
 - [ ] Démo complète SOC et LLM
 
 ### Points en suspens
+- [ ] Espace disque du PC hôte : garder au moins 50 Go libres sur C: (incident du 15 déc., voir docs/depannage/04)
 - [ ] Budget mémoire : 20 Go alloués à Proxmox, déjà 16 Go prévus (OPNsense 2, Wazuh 8, Ubuntu 2, Kali 4) ; Windows (4) et la VM LLM ne tiendront pas tous en même temps
 - [ ] SCA : pas de politique CIS pour Ubuntu 26.04 dans Wazuh 4.14 (la politique 22.04 est ignorée), à mentionner dans le rapport comme limite
 - [ ] Échec du DHCP dans les zones Victimes et Attaquant (fonctionne dans la zone SOC) : vérifier les interfaces activées dans le service DHCP d'OPNsense ; contourné par des IP fixes
