@@ -73,7 +73,8 @@ Mise à jour : 15 décembre 2026
 - [x] Discard coché sur le disque de Kali (VM 301)
 - [x] Installer Kali 2026.3 (Xfce, 10.10.30.10, utilisateur attaquant, nom de machine kali-attaquante)
 - [x] Kali : apt update et agent QEMU installés
-- [ ] Kali : ISO éjectée, redémarrage, snapshot kali_base
+- [x] ISO éjectées des VM 201 et 301, Kali redémarré
+- [ ] Snapshot kali_base
 - [ ] VM Windows (victime), Sysmon et agent Wazuh, snapshot
 
 ### Scénarios d'attaque (13 au 20 décembre)
