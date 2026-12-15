@@ -30,3 +30,24 @@ Un blocage isolé (un test nc) ne produit donc volontairement aucune alerte. Seu
 ## Pour la suite
 
 La règle 87701 avec `no_log` évite de noyer Wazuh sous les blocages du WAN. Pour le projet, une règle personnalisée pourra relever en alerte les blocages venant de la zone Attaquant (10.10.30.0/24) vers le SOC, plus graves qu'un bruit Internet.
+
+## Faux positifs et masquage du scan
+
+Les 3 alertes 87702 du 15 décembre (capture 07-wazuh/53) :
+
+| Heure | Source | Interprétation |
+|---|---|---|
+| 20:20:55 | 176.58.90.207 | Bruit WAN : paquets d'un serveur Internet (port source 443) arrivant hors connexion sur le WAN d'OPNsense |
+| 20:25:05 | 176.58.90.207 | Même bruit, 4 minutes plus tard (fin du silence ignore=240) |
+| 20:29:06 | 10.10.30.10 | Scan nmap de Kali (scénario 1) |
+
+Le délai `ignore="240"` de la règle 87702 s'applique à la règle entière, pas à chaque source. Le bruit du WAN la redéclenche toutes les 4 minutes. Le scan de Kali n'a été détecté que parce qu'il a commencé juste à la fin d'une période de silence (alerte une seconde après) : quelques secondes plus tôt, il aurait été masqué.
+
+## Correction : règle personnalisée 100100
+
+Fichier `config/wazuh/local_rules.xml`, à copier dans `/var/ossec/etc/rules/local_rules.xml` :
+
+- s'appuie directement sur 87701, donc indépendante du silence de 87702 ;
+- ne concerne que la zone Attaquant (10.10.30.0/24) : le bruit du WAN ne la déclenche pas ;
+- 10 blocages de la même source en 30 secondes, niveau 10 ;
+- MITRE T1046 (Network Service Discovery) au lieu de T1110 (Brute Force).
