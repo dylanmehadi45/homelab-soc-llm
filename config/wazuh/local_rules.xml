@@ -52,4 +52,22 @@
     <group>compromission,zone_attaquant,</group>
   </rule>
 
+  <!-- Scénario 3 : élévation de privilèges par abus de sudo (GTFOBins).
+       Les règles natives 5402 (sudo vers root) et 5403 (premier sudo d'un
+       utilisateur) classent l'exploitation en niveau 3 ou 4 : elles ne
+       regardent pas la commande. find -exec lancé en root n'a pas d'usage
+       légitime dans ce lab. Ligne réelle (Ubuntu 26.04, sudo-rs) :
+       sudo[2187]: stagiaire : TTY=/dev/pts/0 ; PWD=/home/stagiaire ;
+       USER=root ; COMMAND=/usr/bin/find . -exec /bin/sh ; -quit -->
+  <rule id="100103" level="12">
+    <if_sid>5402, 5403</if_sid>
+    <regex type="pcre2">COMMAND=\S*find .*-exec </regex>
+    <description>Élévation de privilèges : $(srcuser) exécute find -exec en root via sudo (GTFOBins)</description>
+    <mitre>
+      <id>T1548.003</id>
+      <id>T1059.004</id>
+    </mitre>
+    <group>privilege_escalation,</group>
+  </rule>
+
 </group>
