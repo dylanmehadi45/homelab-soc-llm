@@ -70,7 +70,8 @@ Mise à jour : 15 décembre 2026
 - [ ] Restreindre les règles par défaut de la zone SOC
 
 ### Machines restantes (12 au 13 décembre)
-- [ ] Installer Kali (10.10.30.10), Discard sur le disque, snapshot
+- [x] Discard coché sur le disque de Kali (VM 301)
+- [ ] Installer Kali (10.10.30.10), snapshot
 - [ ] VM Windows (victime), Sysmon et agent Wazuh, snapshot
 
 ### Scénarios d'attaque (13 au 20 décembre)
