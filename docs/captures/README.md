@@ -201,6 +201,7 @@
 | 25-table-partitions-ext4-swap.png | Table des partitions proposée : / en ext4 (40,7 Go) et swap (2,2 Go) |
 | 26-confirmation-ecriture-disque.png | Confirmation de l'écriture des partitions sur sda (défaut Non, répondre 1 : Oui) |
 | 27-selection-logiciels-defaut.png | Sélection des logiciels par défaut : Xfce, top10, outils par défaut (1 2 5 6 7) |
+| 28-boot-disque-bloque-apres-echec-install.png | Après l'échec de l'installation (disque du PC hôte plein) : la VM reste bloquée sur « Booting from Hard Disk... », aucun chargeur d'amorçage installé |
 
 ## 07-wazuh : SIEM de la zone SOC (11 décembre 2026)
 
