@@ -212,6 +212,7 @@
 | 36-graphical-selection-logiciels.png | Sélection des logiciels (mode graphique) : Xfce, top10, outils par défaut |
 | 37-graphical-grub-oui.png | Installation des logiciels terminée sans erreur ; GRUB sur le disque principal : Oui |
 | 38-graphical-grub-peripherique.png | Choix du périphérique pour GRUB : « Choix manuel » sélectionné par défaut, à remplacer par /dev/sda |
+| 39-redemarrage-sur-iso-apres-install.png | Fin de l'installation : la VM a redémarré sur l'ISO (ide2 encore en premier dans l'ordre de démarrage) |
 
 ## 07-wazuh : SIEM de la zone SOC (11 décembre 2026)
 
