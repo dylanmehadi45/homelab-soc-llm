@@ -34,7 +34,7 @@ Mise à jour : 15 décembre 2026
 - [ ] Snapshot Proxmox opnsense_base (à vérifier)
 - [ ] Restreindre les règles par défaut de la zone SOC (après Wazuh)
 - [x] Règle agents des victimes vers Wazuh (TCP 1514-1515)
-- [ ] Vérifier que l'attaquant est bloqué vers le SOC (test depuis Kali)
+- [x] Attaquant bloqué vers le SOC : nc vers 10.10.10.10:443 en délai dépassé depuis Kali, victime joignable en SSH (15 déc.)
 
 ## Accès à distance (5 décembre)
 

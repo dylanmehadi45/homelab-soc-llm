@@ -217,7 +217,7 @@
 | 40-shutdown-echoue-menu-iso.png | Trois Shutdown de la VM 301 en échec (le menu de l'ISO ignore l'arrêt ACPI, puis verrou) : utiliser Stop |
 | 41-bureau-kali-installe.png | Kali 2026.3 installé : bureau Xfce après démarrage sur le disque |
 | 42-ip-et-nc-victime-timeout.png | Kali : eth0 en 10.10.30.10/24, utilisateur attaquant, machine kali-attaquante ; nc vers 10.10.20.10:22 en délai dépassé (victime ou OPNsense arrêtés après l'incident disque) |
-| 43-segmentation-victime-ouverte-soc-bloque.png | Test de segmentation depuis Kali : 10.10.20.10:22 ouvert, 10.10.10.10:443 en délai dépassé (à confirmer avec Wazuh démarré) |
+| 43-segmentation-victime-ouverte-soc-bloque.png | Test de segmentation depuis Kali : 10.10.20.10:22 ouvert, 10.10.10.10:443 en délai dépassé alors que la VM Wazuh tourne : blocage par OPNsense confirmé |
 
 ## 07-wazuh : SIEM de la zone SOC (11 décembre 2026)
 
