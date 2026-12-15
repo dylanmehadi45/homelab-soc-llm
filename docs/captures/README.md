@@ -295,3 +295,4 @@
 | 04-recherche-auth-failed-vide.png | Recherche agent.name: ubuntu-victime and rule.groups: authentication_failed juste après le lancement : aucun résultat, avertissement de syntaxe |
 | 05-hydra-timeout-port-22.png | hydra : « could not connect to ssh://10.10.20.10:22 - Timeout », cause : VM 201 ubuntu-victime éteinte |
 | 06-dashboard-victime-apres-hydra.png | Après le bruteforce : 45 alertes sur ubuntu-victime, 20 échecs d'authentification, niveaux 3, 5 et 7 seulement, MITRE Password Guessing, SSH, Valid Accounts, Remote Services |
+| 07-dashboard-victime-niveau-10-brute-force.png | Quelques secondes plus tard : 53 alertes, 23 échecs, apparition du niveau 10 et de la technique Brute Force (barre des tâches retirée) |
