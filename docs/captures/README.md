@@ -312,3 +312,5 @@
 | 17-shell-root-via-find-exec.png | Exploitation : après une tentative mal ordonnée (-exec . /bin/sh), sudo find . -exec /bin/sh \; -quit ouvre un shell root (invite #) |
 | 18-id-root-uid-0.png | Dans le shell obtenu : id renvoie uid=0(root) gid=0(root) ; les ^[ viennent des flèches du clavier, non gérées par /bin/sh |
 | 19-lecture-etc-shadow-root.png | En root : lecture de /etc/shadow (fichier réservé à root) ; les 3 premiers comptes n'ont pas d'empreinte (*), aucun secret exposé |
+| 20-dashboard-stagiaire-niveau-max-4.png | Recherche data.srcuser:stagiaire : 8 alertes, niveau maximal 4, MITRE Valid Accounts et Sudo and Sudo Caching, aucune alerte de niveau 12 |
+| 21-events-stagiaire-sudo-5402-5403.png | Détail : 5403 « First time user executed sudo » (niveau 4) à 21:05:30, puis 5402 « Successful sudo to ROOT executed » (niveau 3) à 21:05:48 et 21:06:00 : l'élévation de privilèges passe pour une action banale |
