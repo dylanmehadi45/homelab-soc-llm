@@ -103,6 +103,7 @@
 | 50-mise-a-jour-requise-plugin.png | Installation d'un plugin refusée : mise à jour vers 26.7.10p2 requise |
 | 51-notes-version-26-7-10.png | Notes de version d'OPNsense 26.7.10 avant la mise à jour |
 | 52-mise-a-jour-en-cours.png | Mise à jour d'OPNsense en cours (105 paquets) |
+| 53-syslog-distant-vers-wazuh.png | Destination syslog distante : UDP(4), filter (filterlog), 10.10.10.10:514, RFC5424 décoché |
 
 ## 04-tailscale : accès à distance pour le binôme (5 décembre 2026)
 
