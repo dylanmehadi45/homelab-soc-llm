@@ -327,3 +327,4 @@
 | 01-creation-vm-onglet-os.png | Création de la VM Windows : ISO Windows 11 (build 26300) sélectionnée, type d'OS encore sur Linux |
 | 02-onglet-os-windows-virtio.png | Onglet OS corrigé : Microsoft Windows 11/2022/2025, lecteur supplémentaire virtio-win-0.1.302.iso |
 | 03-onglet-system-par-defaut.png | Onglet System non prérempli : i440fx, SeaBIOS, TPM décoché (à passer en q35, OVMF, EFI et TPM v2.0) |
+| 04-onglet-disks-par-defaut.png | Onglet Disks par défaut : 32 Go, Discard décoché (à passer en 64 Go, Discard et SSD emulation) |
