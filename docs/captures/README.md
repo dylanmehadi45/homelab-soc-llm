@@ -195,6 +195,7 @@
 | 19-config-manuelle-ip-10-10-30-10.png | Configuration réseau manuelle (choix 3) : adresse 10.10.30.10/24, passerelle proposée 10.10.30.1 |
 | 20-passerelle-dns-hostname.png | Passerelle et DNS 10.10.30.1, demande du nom de machine (recadrée) |
 | 21-identifiant-attaquanty-faute.png | Identifiant saisi avec une faute de frappe : attaquanty (conservé) |
+| 22-mot-de-passe-et-demarrage-partitionnement.png | Mot de passe saisi (masqué), horloge, démarrage de l'outil de partitionnement (recadrée) |
 
 ## 07-wazuh : SIEM de la zone SOC (11 décembre 2026)
 
