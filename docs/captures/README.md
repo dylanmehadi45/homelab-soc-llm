@@ -310,3 +310,4 @@
 | 15-id-et-sudo-l-stagiaire.png | Reconnaissance des droits : stagiaire (uid 1001, sans groupe sudo) peut lancer /usr/bin/find en root sans mot de passe |
 | 16-find-sans-exec.png | Première tentative sans l'option -exec : find ne lance rien, pas de shell root |
 | 17-shell-root-via-find-exec.png | Exploitation : après une tentative mal ordonnée (-exec . /bin/sh), sudo find . -exec /bin/sh \; -quit ouvre un shell root (invite #) |
+| 18-id-root-uid-0.png | Dans le shell obtenu : id renvoie uid=0(root) gid=0(root) ; les ^[ viennent des flèches du clavier, non gérées par /bin/sh |
