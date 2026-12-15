@@ -293,4 +293,4 @@
 | 02-hydra-option-P-manquante.png | Nouvelles erreurs hydra : sans -P, mdp.txt est pris pour la cible et l'IP pour le service |
 | 03-hydra-attaque-lancee.png | Scénario 2 lancé : hydra, 4 tâches, 50 essais sur adminlab vers ssh://10.10.20.10:22 |
 | 04-recherche-auth-failed-vide.png | Recherche agent.name: ubuntu-victime and rule.groups: authentication_failed juste après le lancement : aucun résultat, avertissement de syntaxe |
-| 05-hydra-timeout-port-22.png | hydra : « could not connect to ssh://10.10.20.10:22 - Timeout », alors que le port 22 répondait à 16 h 15 |
+| 05-hydra-timeout-port-22.png | hydra : « could not connect to ssh://10.10.20.10:22 - Timeout », cause : VM 201 ubuntu-victime éteinte |
