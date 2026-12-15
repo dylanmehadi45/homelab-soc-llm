@@ -317,3 +317,4 @@
 | 21-events-stagiaire-sudo-5402-5403.png | Détail : 5403 « First time user executed sudo » (niveau 4) à 21:05:30, puis 5402 « Successful sudo to ROOT executed » (niveau 3) à 21:05:48 et 21:06:00 : l'élévation de privilèges passe pour une action banale |
 | 22-full-log-tape-dans-recherche.png | full_log tapé dans la barre de recherche principale au lieu de la liste des champs : aucun résultat |
 | 23-rejeu-elevation-root.png | Rejeu de l'attaque après activation de la règle 100103 : SSH stagiaire depuis 10.10.30.10, sudo find -exec, uid=0(root) |
+| 24-chaine-100102-100103.png | Chaîne complète : 100102 (connexion SSH depuis 10.10.30.10, niveau 13) puis 100103 (find -exec en root, niveau 12) ; srcip vide sur 100103 |

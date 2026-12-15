@@ -81,7 +81,7 @@ Mise à jour : 15 décembre 2026
 ### Scénarios d'attaque (13 au 20 décembre)
 - [x] Reconnaissance réseau depuis Kali (15 déc., docs/scenarios/01-reconnaissance-reseau.md)
 - [x] Bruteforce SSH sur ubuntu-victime (15 déc., docs/scenarios/02-bruteforce-ssh.md)
-- [ ] Élévation de privilèges
+- [x] Élévation de privilèges par abus de sudo find (15 déc., docs/scenarios/03-elevation-privileges-sudo.md)
 - [ ] Persistance (Atomic Red Team)
 - [ ] Mouvement latéral simple
 - [ ] Transmettre les alertes réelles au binôme
@@ -89,6 +89,7 @@ Mise à jour : 15 décembre 2026
 ### Détection (21 au 27 décembre)
 - [x] Règle 100100 : scan depuis la zone Attaquant (T1046)
 - [x] Règles 100101 et 100102 : compromission SSH depuis la zone Attaquant (T1110.001, T1078, T1021.004)
+- [x] Règle 100103 : élévation de privilèges par sudo find -exec (T1548.003, T1059.004)
 - [ ] Autres règles et décodeurs personnalisés
 - [ ] Matrice de détection MITRE ATT&CK
 - [ ] Tests de bout en bout avec la partie LLM
