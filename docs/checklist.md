@@ -96,6 +96,6 @@ Mise à jour : 15 décembre 2026
 ### Points en suspens
 - [ ] Budget mémoire : 20 Go alloués à Proxmox, déjà 16 Go prévus (OPNsense 2, Wazuh 8, Ubuntu 2, Kali 4) ; Windows (4) et la VM LLM ne tiendront pas tous en même temps
 - [ ] SCA : pas de politique CIS pour Ubuntu 26.04 dans Wazuh 4.14 (la politique 22.04 est ignorée), à mentionner dans le rapport comme limite
-- [ ] Échec du DHCP dans la zone Victimes
+- [ ] Échec du DHCP dans les zones Victimes et Attaquant (fonctionne dans la zone SOC) : vérifier les interfaces activées dans le service DHCP d'OPNsense ; contourné par des IP fixes
 - [ ] Cause du blocage d'accès du binôme (journal de dépannage)
 - [ ] Optionnel : règle ICMP des victimes vers OPNsense

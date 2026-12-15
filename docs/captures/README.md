@@ -191,6 +191,7 @@
 | 15-recreation-vm-301-id-deja-pris.png | Tentative de recréer la VM 301 : ID déjà utilisé (champ rouge) et pool-llm sélectionné par erreur ; annulé, la VM existante est réutilisée |
 | 16-disque-discard-coche.png | Disque scsi0 de la VM 301 : Discard et IO thread cochés, réseau sur vmbr3 |
 | 17-installateur-texte-liste-langues-31-75.png | Installateur Kali en mode texte (console xterm.js) : langues 31 à 75, French en 24 hors écran |
+| 18-dhcp-echoue-zone-attaquant.png | Installateur Kali : clavier 30 (français), interface ens18 détectée, échec de la configuration DHCP dans la zone Attaquant |
 
 ## 07-wazuh : SIEM de la zone SOC (11 décembre 2026)
 
