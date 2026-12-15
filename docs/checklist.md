@@ -1,6 +1,6 @@
 # Checklist du projet
 
-Mise à jour : 15 décembre 2026
+Mise à jour : 15 décembre 2026, 21 h 50. Avancement de la partie SOC estimé à 72 % pour 45 % du temps écoulé.
 
 ## Cadrage et organisation (3 décembre)
 
