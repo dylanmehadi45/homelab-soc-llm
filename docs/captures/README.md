@@ -210,6 +210,7 @@
 | 34-graphical-terminer-partitionnement-bouton-continuer.png | Même écran avec le bouton Continuer visible |
 | 35-graphical-confirmation-ecriture-disque.png | Confirmation de l'écriture sur sda (ext4 et swap), Non coché par défaut |
 | 36-graphical-selection-logiciels.png | Sélection des logiciels (mode graphique) : Xfce, top10, outils par défaut |
+| 37-graphical-grub-oui.png | Installation des logiciels terminée sans erreur ; GRUB sur le disque principal : Oui |
 
 ## 07-wazuh : SIEM de la zone SOC (11 décembre 2026)
 
