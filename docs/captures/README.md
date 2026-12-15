@@ -196,6 +196,7 @@
 | 20-passerelle-dns-hostname.png | Passerelle et DNS 10.10.30.1, demande du nom de machine (recadrée) |
 | 21-identifiant-attaquanty-faute.png | Identifiant saisi avec une faute de frappe : attaquanty (conservé) |
 | 22-mot-de-passe-et-demarrage-partitionnement.png | Mot de passe saisi (masqué), horloge, démarrage de l'outil de partitionnement (recadrée) |
+| 23-partitionnement-disque-entier-sda.png | Partitionnement assisté sur un disque entier, disque sda 42,9 Go QEMU HARDDISK (recadrée, conversation tierce retirée) |
 
 ## 07-wazuh : SIEM de la zone SOC (11 décembre 2026)
 
