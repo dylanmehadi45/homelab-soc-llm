@@ -273,3 +273,4 @@
 | 44-indexer-9200-local-uniquement.png | L'API de l'indexer (port 9200) n'écoute que sur 127.0.0.1 : inaccessible depuis la VM LLM |
 | 45-ossec-conf-bloc-syslog-514.png | ossec.conf : bloc remote syslog UDP 514 ajouté, réservé à OPNsense (10.10.10.1), écoute sur 10.10.10.10 |
 | 46-remoted-ecoute-udp-514.png | Après redémarrage du manager : wazuh-remoted écoute en UDP sur 10.10.10.10:514 |
+| 47-tcpdump-syslog-opnsense-recu.png | tcpdump sur Wazuh : syslog reçu de 10.10.10.1 (local0.info, filterlog, format CSV pf, blocages côté WAN) pendant le test nc depuis Kali |
