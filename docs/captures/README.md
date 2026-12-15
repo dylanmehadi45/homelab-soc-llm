@@ -218,6 +218,7 @@
 | 41-bureau-kali-installe.png | Kali 2026.3 installé : bureau Xfce après démarrage sur le disque |
 | 42-ip-et-nc-victime-timeout.png | Kali : eth0 en 10.10.30.10/24, utilisateur attaquant, machine kali-attaquante ; nc vers 10.10.20.10:22 en délai dépassé (victime ou OPNsense arrêtés après l'incident disque) |
 | 43-segmentation-victime-ouverte-soc-bloque.png | Test de segmentation depuis Kali : 10.10.20.10:22 ouvert, 10.10.10.10:443 en délai dépassé alors que la VM Wazuh tourne : blocage par OPNsense confirmé |
+| 44-hostnamectl-kali.png | hostnamectl : kali-attaquante, Kali Rolling, noyau 7.1.5, KVM ; hostname -i = 10.10.30.10 |
 
 ## 07-wazuh : SIEM de la zone SOC (11 décembre 2026)
 
