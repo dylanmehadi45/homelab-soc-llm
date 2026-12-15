@@ -79,7 +79,7 @@ Mise à jour : 15 décembre 2026
 - [ ] VM Windows (victime), Sysmon et agent Wazuh, snapshot
 
 ### Scénarios d'attaque (13 au 20 décembre)
-- [ ] Reconnaissance réseau depuis Kali
+- [x] Reconnaissance réseau depuis Kali (15 déc., docs/scenarios/01-reconnaissance-reseau.md)
 - [ ] Bruteforce SSH sur ubuntu-victime
 - [ ] Élévation de privilèges
 - [ ] Persistance (Atomic Red Team)
@@ -87,7 +87,8 @@ Mise à jour : 15 décembre 2026
 - [ ] Transmettre les alertes réelles au binôme
 
 ### Détection (21 au 27 décembre)
-- [ ] Règles et décodeurs personnalisés
+- [x] Règle 100100 : scan depuis la zone Attaquant (T1046)
+- [ ] Autres règles et décodeurs personnalisés
 - [ ] Matrice de détection MITRE ATT&CK
 - [ ] Tests de bout en bout avec la partie LLM
 
