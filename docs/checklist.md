@@ -71,7 +71,7 @@ Mise à jour : 15 décembre 2026
 
 ### Machines restantes (12 au 13 décembre)
 - [x] Discard coché sur le disque de Kali (VM 301)
-- [x] Installer Kali 2026.3 (Xfce, 10.10.30.10, utilisateur attaquanty)
+- [x] Installer Kali 2026.3 (Xfce, 10.10.30.10, utilisateur attaquant, nom de machine kali-attaquante)
 - [ ] Kali : agent QEMU, ISO éjectée, tests de segmentation, snapshot kali_base
 - [ ] VM Windows (victime), Sysmon et agent Wazuh, snapshot
 

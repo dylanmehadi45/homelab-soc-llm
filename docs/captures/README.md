@@ -215,6 +215,7 @@
 | 39-redemarrage-sur-iso-apres-install.png | Fin de l'installation : la VM a redémarré sur l'ISO (ide2 encore en premier dans l'ordre de démarrage) |
 | 40-shutdown-echoue-menu-iso.png | Trois Shutdown de la VM 301 en échec (le menu de l'ISO ignore l'arrêt ACPI, puis verrou) : utiliser Stop |
 | 41-bureau-kali-installe.png | Kali 2026.3 installé : bureau Xfce après démarrage sur le disque |
+| 42-ip-et-nc-victime-timeout.png | Kali : eth0 en 10.10.30.10/24, utilisateur attaquant, machine kali-attaquante ; nc vers 10.10.20.10:22 en délai dépassé (victime ou OPNsense arrêtés après l'incident disque) |
 
 ## 07-wazuh : SIEM de la zone SOC (11 décembre 2026)
 
