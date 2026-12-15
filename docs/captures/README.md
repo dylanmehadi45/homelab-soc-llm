@@ -292,3 +292,4 @@
 | 01-hydra-erreur-syntaxe-url.png | Scénario 2 : liste de 50 mots de passe prête ; hydra en erreur (Unknown service) : option -P oubliée devant mdp.txt |
 | 02-hydra-option-P-manquante.png | Nouvelles erreurs hydra : sans -P, mdp.txt est pris pour la cible et l'IP pour le service |
 | 03-hydra-attaque-lancee.png | Scénario 2 lancé : hydra, 4 tâches, 50 essais sur adminlab vers ssh://10.10.20.10:22 |
+| 04-recherche-auth-failed-vide.png | Recherche agent.name: ubuntu-victime and rule.groups: authentication_failed juste après le lancement : aucun résultat, avertissement de syntaxe |
