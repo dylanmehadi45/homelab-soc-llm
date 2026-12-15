@@ -222,6 +222,7 @@
 | 43-segmentation-victime-ouverte-soc-bloque.png | Test de segmentation depuis Kali : 10.10.20.10:22 ouvert, 10.10.10.10:443 en délai dépassé alors que la VM Wazuh tourne : blocage par OPNsense confirmé |
 | 44-hostnamectl-kali.png | hostnamectl : kali-attaquante, Kali Rolling, noyau 7.1.5, KVM ; hostname -i = 10.10.30.10 |
 | 45-ejection-iso-kali.png | Éjection de l'ISO Kali 2026.3 sur la VM 301 : Do not use any media |
+| 46-scenario1-nmap-soc-200-ports-filtres.png | Scénario 1 : nmap -Pn -sS -p 1-200 10.10.10.10 depuis Kali, 200 ports filtrés (aucune réponse), 41,6 s, fin vers 20:29 |
 
 ## 07-wazuh : SIEM de la zone SOC (11 décembre 2026)
 
