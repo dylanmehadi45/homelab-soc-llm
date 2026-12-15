@@ -67,7 +67,7 @@ Mise à jour : 15 décembre 2026
 - [x] Test de détection : échecs sudo visibles dans Threat Hunting avec mapping ATT&CK
 - [x] Snapshots agent_connecte (VM 201) et compte_binome (VM 110)
 - [x] Journaux du pare-feu OPNsense envoyés à Wazuh (syslog UDP 514, filterlog), réception vérifiée avec tcpdump
-- [ ] Vérifier le décodage et les alertes des journaux OPNsense dans Wazuh
+- [x] Décodage des journaux OPNsense vérifié (wazuh-logtest, décodeur pf) et alerte 87702 sur rafale de blocages
 - [ ] Restreindre les règles par défaut de la zone SOC
 
 ### Machines restantes (12 au 13 décembre)

@@ -24,7 +24,8 @@ Un blocage isolé (un test nc) ne produit donc volontairement aucune alerte. Seu
 ## Vérifications
 
 - wazuh-logtest sur une ligne réelle (capture 07-wazuh/50) : décodeur pf, action block, srcip 10.10.30.10, dstip 10.10.10.10, dstport 443, protocole tcp, règle 87701 niveau 5. Le décodage fonctionne.
-- Scan nmap depuis Kali vers 10.10.10.10 : alerte 87702 attendue (à compléter).
+- Scan nmap depuis Kali vers 10.10.10.10 : 3 alertes 87702 de niveau 10 visibles dans Threat Hunting (capture 07-wazuh/51). La chaîne OPNsense, syslog, Wazuh fonctionne.
+- Limite constatée : la règle 87702 est rattachée à MITRE T1110 (Brute Force), alors qu'un scan relève de T1046 (Network Service Discovery). Une règle personnalisée corrigera ce mapping.
 
 ## Pour la suite
 

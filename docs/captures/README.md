@@ -277,3 +277,4 @@
 | 48-aucune-alerte-srcip-kali.png | Threat Hunting, data.srcip: 10.10.30.10 sur 24 h : aucun résultat (décodage ou niveau de règle à vérifier) |
 | 49-lignes-filterlog-kali-bloque.png | Lignes filterlog de Kali : DNS autorisé (règle 83) et SYN vers 10.10.10.10:443 bloqués par la règle par défaut (8) sur vtnet3 |
 | 50-logtest-filterlog-pf-87701.png | wazuh-logtest sur une ligne filterlog de Kali : décodeur pf, srcip 10.10.30.10, dstip 10.10.10.10:443, règle 87701 niveau 5 |
+| 51-alertes-87702-scan.png | Threat Hunting, rule.id: 87702 : 3 alertes de niveau 10 (vers 20:20, 20:25 et 20:29), MITRE Brute Force, sources à identifier |
