@@ -281,3 +281,4 @@
 | 51-alertes-87702-scan.png | Threat Hunting, rule.id: 87702 : 3 alertes de niveau 10 (vers 20:20, 20:25 et 20:29), MITRE Brute Force, sources à identifier |
 | 52-events-87702-toutes-les-4-minutes.png | Events 87702 : 20:20:55, 20:25:05, 20:29:06, soit une alerte toutes les 4 minutes environ (délai ignore=240 de la règle) |
 | 53-events-87702-srcip.png | Sources des alertes 87702 : 176.58.90.207 à 20:20:55 et 20:25:05 (bruit WAN), 10.10.30.10 à 20:29:06 (scan nmap de Kali) |
+| 54-local-rules-regle-100100.png | local_rules.xml : règle 100100 ajoutée après le groupe d'exemple (100001) |
