@@ -188,6 +188,7 @@
 | 12-vm-kali-hardware-initial.png | VM 301 kali-attaquant créée : 4 Go, 2 cœurs, 40 Go, vmbr3 (pare-feu Proxmox et Discard à corriger) |
 | 13-vm-kali-options.png | Options de la VM 301 : agent QEMU activé, KVM actif, démarrage sur le disque puis l'ISO |
 | 14-installateur-texte-langues.png | Installateur Kali en mode texte : liste des langues (suite de la liste) |
+| 15-recreation-vm-301-id-deja-pris.png | Tentative de recréer la VM 301 : ID déjà utilisé (champ rouge) et pool-llm sélectionné par erreur ; annulé, la VM existante est réutilisée |
 
 ## 07-wazuh : SIEM de la zone SOC (11 décembre 2026)
 
