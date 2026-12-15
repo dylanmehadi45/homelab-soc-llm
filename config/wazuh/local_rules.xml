@@ -36,4 +36,20 @@
     <group>authentication_success,compromission,zone_attaquant,</group>
   </rule>
 
+  <!-- Scénario 2 (version robuste) : toute connexion SSH réussie depuis la
+       zone Attaquant. Aucun usage légitime n'existe depuis cette zone.
+       Nécessaire car sshd journalise un succès immédiatement, alors qu'il
+       retarde les échecs (délai PAM) : avec hydra en parallèle, le succès
+       arrive avant les échecs et la règle 100101 ne peut pas corréler. -->
+  <rule id="100102" level="13">
+    <if_sid>5715</if_sid>
+    <srcip>10.10.30.0/24</srcip>
+    <description>Connexion SSH réussie depuis la zone Attaquant ($(srcip)) : compte $(dstuser) probablement compromis</description>
+    <mitre>
+      <id>T1078</id>
+      <id>T1021.004</id>
+    </mitre>
+    <group>compromission,zone_attaquant,</group>
+  </rule>
+
 </group>

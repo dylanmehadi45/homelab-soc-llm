@@ -301,3 +301,4 @@
 | 07-dashboard-victime-niveau-10-brute-force.png | Quelques secondes plus tard : 53 alertes, 23 échecs, apparition du niveau 10 et de la technique Brute Force (barre des tâches retirée) |
 | 08-events-bruteforce-succes-5715.png | Détail des alertes : 5760 (échecs, niveau 5), 5763 et 2502 (bruteforce, niveau 10) depuis 10.10.30.10, puis 5715 « sshd: authentication success » depuis 10.10.30.10 à 20:47:19 : hydra a trouvé le mot de passe ; aucune alerte de corrélation échecs puis succès |
 | 09-deuxieme-hydra-pas-de-niveau-12.png | Deuxième bruteforce (20:53) : 87 alertes, 49 échecs, 6 succès, mais aucune alerte de niveau 12 ou plus : la règle 100101 ne s'est pas déclenchée |
+| 10-succes-avant-echecs.png | Ordre des événements du deuxième bruteforce : succès 5715 à 20:53:26.0, avant les échecs 5760 et l'alerte 5763 (20:53:26.1 et après) : la corrélation « échecs puis succès » ne peut pas se déclencher |
