@@ -214,6 +214,7 @@
 | 38-graphical-grub-peripherique.png | Choix du périphérique pour GRUB : « Choix manuel » sélectionné par défaut, à remplacer par /dev/sda |
 | 39-redemarrage-sur-iso-apres-install.png | Fin de l'installation : la VM a redémarré sur l'ISO (ide2 encore en premier dans l'ordre de démarrage) |
 | 40-shutdown-echoue-menu-iso.png | Trois Shutdown de la VM 301 en échec (le menu de l'ISO ignore l'arrêt ACPI, puis verrou) : utiliser Stop |
+| 41-bureau-kali-installe.png | Kali 2026.3 installé : bureau Xfce après démarrage sur le disque |
 
 ## 07-wazuh : SIEM de la zone SOC (11 décembre 2026)
 
