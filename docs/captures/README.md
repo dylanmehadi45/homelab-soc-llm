@@ -311,3 +311,4 @@
 | 16-find-sans-exec.png | Première tentative sans l'option -exec : find ne lance rien, pas de shell root |
 | 17-shell-root-via-find-exec.png | Exploitation : après une tentative mal ordonnée (-exec . /bin/sh), sudo find . -exec /bin/sh \; -quit ouvre un shell root (invite #) |
 | 18-id-root-uid-0.png | Dans le shell obtenu : id renvoie uid=0(root) gid=0(root) ; les ^[ viennent des flèches du clavier, non gérées par /bin/sh |
+| 19-lecture-etc-shadow-root.png | En root : lecture de /etc/shadow (fichier réservé à root) ; les 3 premiers comptes n'ont pas d'empreinte (*), aucun secret exposé |
