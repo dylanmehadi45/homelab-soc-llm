@@ -296,3 +296,4 @@
 | 05-hydra-timeout-port-22.png | hydra : « could not connect to ssh://10.10.20.10:22 - Timeout », cause : VM 201 ubuntu-victime éteinte |
 | 06-dashboard-victime-apres-hydra.png | Après le bruteforce : 45 alertes sur ubuntu-victime, 20 échecs d'authentification, niveaux 3, 5 et 7 seulement, MITRE Password Guessing, SSH, Valid Accounts, Remote Services |
 | 07-dashboard-victime-niveau-10-brute-force.png | Quelques secondes plus tard : 53 alertes, 23 échecs, apparition du niveau 10 et de la technique Brute Force (barre des tâches retirée) |
+| 08-events-bruteforce-succes-5715.png | Détail des alertes : 5760 (échecs, niveau 5), 5763 et 2502 (bruteforce, niveau 10) depuis 10.10.30.10, puis 5715 « sshd: authentication success » depuis 10.10.30.10 à 20:47:19 : hydra a trouvé le mot de passe ; aucune alerte de corrélation échecs puis succès |
