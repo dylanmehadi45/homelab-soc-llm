@@ -17,4 +17,23 @@
     <group>recon,zone_attaquant,</group>
   </rule>
 
+  <!-- Scénario 2 : connexion réussie après des échecs, depuis la zone Attaquant.
+       La règle native 40112 (échecs puis succès) ne s'est pas déclenchée :
+       avec hydra en parallèle, l'alerte de bruteforce 5763 est arrivée
+       2 secondes après le succès 5715. Ici, un seul échec suffit à
+       établir le contexte. -->
+  <rule id="100101" level="13" timeframe="120">
+    <if_matched_group>authentication_failed</if_matched_group>
+    <if_group>authentication_success</if_group>
+    <same_source_ip />
+    <srcip>10.10.30.0/24</srcip>
+    <description>Compte compromis : connexion réussie depuis la zone Attaquant ($(srcip)) après des échecs d'authentification</description>
+    <mitre>
+      <id>T1110.001</id>
+      <id>T1078</id>
+      <id>T1021.004</id>
+    </mitre>
+    <group>authentication_success,compromission,zone_attaquant,</group>
+  </rule>
+
 </group>
