@@ -40,7 +40,7 @@ Capture 08-scenarios/10 : le succès (20:53:26.0) est journalisé avant les éch
 | Règle | Niveau | Logique | Résultat |
 |---|---|---|---|
 | 100101 | 13 | Succès SSH après au moins un échec de la même IP de la zone Attaquant (120 s) | Ne se déclenche pas avec hydra rapide (ordre des journaux) ; conservée pour un bruteforce lent |
-| 100102 | 13 | Tout succès SSH (5715) depuis 10.10.30.0/24 : aucun usage légitime depuis cette zone | Déclenchée (capture 08-scenarios/11) |
+| 100102 | 13 | Tout succès SSH (5715) depuis 10.10.30.0/24 : aucun usage légitime depuis cette zone | Déclenchée à 20:56:22, avec l'IP et le compte dans la description (captures 08-scenarios/11 et 12) |
 
 ## Réponse proposée
 
