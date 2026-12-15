@@ -284,3 +284,9 @@
 | 54-local-rules-regle-100100.png | local_rules.xml : règle 100100 ajoutée après le groupe d'exemple (100001) |
 | 55-alerte-100100-t1046.png | Après relance du scan : alerte personnalisée 100100, niveau 10, MITRE Network Service Discovery (T1046) |
 | 56-event-100100-srcip-kali.png | Événement 100100 à 20:36:43 : description dynamique avec l'IP source, data.srcip 10.10.30.10, un seul hit (aucun faux positif WAN) |
+
+## 08-scenarios
+
+| Fichier | Contenu |
+|---|---|
+| 01-hydra-erreur-syntaxe-url.png | Scénario 2 : liste de 50 mots de passe prête ; hydra refuse la syntaxe ssh://10.10.20.10 (Unknown service) |
