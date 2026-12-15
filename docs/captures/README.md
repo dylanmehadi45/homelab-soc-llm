@@ -309,3 +309,4 @@
 | 14-ssh-stagiaire-depuis-kali.png | Scénario 3 : connexion SSH de Kali sur ubuntu-victime avec le compte stagiaire |
 | 15-id-et-sudo-l-stagiaire.png | Reconnaissance des droits : stagiaire (uid 1001, sans groupe sudo) peut lancer /usr/bin/find en root sans mot de passe |
 | 16-find-sans-exec.png | Première tentative sans l'option -exec : find ne lance rien, pas de shell root |
+| 17-shell-root-via-find-exec.png | Exploitation : après une tentative mal ordonnée (-exec . /bin/sh), sudo find . -exec /bin/sh \; -quit ouvre un shell root (invite #) |
