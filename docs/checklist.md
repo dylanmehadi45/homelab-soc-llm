@@ -76,7 +76,8 @@ Mise à jour : 15 décembre 2026
 - [x] Kali : apt update et agent QEMU installés
 - [x] ISO éjectées des VM 201 et 301, Kali redémarré
 - [x] Snapshot kali_base
-- [ ] VM Windows (victime), Sysmon et agent Wazuh, snapshot
+- [x] VM 202 windows-victime créée : Windows 11 Enterprise 26H2 (évaluation 90 jours), q35, UEFI, Secure Boot, TPM 2.0, 2 cœurs, 4 Go, 64 Go, vmbr2, pilotes VirtIO
+- [ ] Installer Windows (10.10.20.20), Sysmon, agent Wazuh, snapshot
 
 ### Scénarios d'attaque (13 au 20 décembre)
 - [x] Reconnaissance réseau depuis Kali (15 déc., docs/scenarios/01-reconnaissance-reseau.md)
