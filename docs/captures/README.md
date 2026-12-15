@@ -207,6 +207,7 @@
 | 31-boot-order-avant-modification.png | Ordre de démarrage de la VM 301 avant modification : scsi0, ide2, net0 |
 | 32-graphical-install-schema-partition.png | Réinstallation en Graphical install : schéma « Tout dans une seule partition » sur sda 42,9 Go |
 | 33-graphical-table-partitions.png | Table des partitions en mode graphique : / ext4 40,7 Go et swap 2,2 Go, « Terminer le partitionnement » sélectionné |
+| 34-graphical-terminer-partitionnement-bouton-continuer.png | Même écran avec le bouton Continuer visible |
 
 ## 07-wazuh : SIEM de la zone SOC (11 décembre 2026)
 
