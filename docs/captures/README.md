@@ -307,3 +307,4 @@
 | 12-event-100102-compte-adminlab.png | Événement 100102 à 20:56:22 : « Connexion SSH réussie depuis la zone Attaquant (10.10.30.10) : compte adminlab... », niveau 13, entouré des échecs 5760 et de l'alerte 5763 |
 | 13-preparation-stagiaire-sudoers-find.png | Scénario 3, préparation : compte stagiaire créé, erreur de configuration « stagiaire ALL=(root) NOPASSWD: /usr/bin/find » dans /etc/sudoers.d/stagiaire, visudo -c : parsed OK |
 | 14-ssh-stagiaire-depuis-kali.png | Scénario 3 : connexion SSH de Kali sur ubuntu-victime avec le compte stagiaire |
+| 15-id-et-sudo-l-stagiaire.png | Reconnaissance des droits : stagiaire (uid 1001, sans groupe sudo) peut lancer /usr/bin/find en root sans mot de passe |
